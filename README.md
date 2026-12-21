@@ -6,7 +6,7 @@ Built on SPT 5.0's loot tables, and keeps everything in them. Where a loot spot 
 
 - Rare items like LEDX can spawn where they should
 - Poster spots can give any poster
-- Fewer empty crates, weapon boxes and safes
+- Fixes the BSG bug where crates, weapon boxes and safes spawn empty far too often
 
 Same amount of loot. Works with SVM.
 

@@ -5,7 +5,7 @@
 First release, for SPT 5.0.
 
 - Keeps all of SPT 5.0's loot and adds rare items from SPT 4.1's data where a spot or container hasn't changed. Anything new or changed in 1.x stays as SPT 5.0 has it.
-- Containers that the 1.x data has empty far too often are empty about as often as they used to be.
+- Fixes the BSG bug where crates, weapon boxes, safes and drawers spawn empty far too often.
 - Padlocked crates and the long and green weapon boxes are never empty.
 - LEDX and defibrillators stay out of Medcases and Medbags, as on live.
 - If an SPT update changes a map's loot data, that map uses SPT's own loot until the mod is updated, and the server log says so.
