@@ -2,7 +2,7 @@
 
 More loot variety for SPT 5.0.
 
-SPT's loot tables are built from live raid dumps. Rare items don't always turn up in a set of dumps, so some spots never list them. This adds them from SPT 4.1's loot data, which was built from far more raids, wherever the spot is still the same in 1.x.
+Built on SPT 5.0's loot tables, and keeps everything in them. Where a loot spot or container is the same as it was in SPT 4.1, it also adds the rare items SPT 4.1's data saw there (built from far more raids). Anything new or changed in 1.x stays exactly as SPT 5.0 has it.
 
 - Rare items like LEDX can spawn where they should
 - Loose ammo spots give any ammo, not just one type
