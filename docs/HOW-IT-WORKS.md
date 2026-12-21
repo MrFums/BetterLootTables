@@ -70,7 +70,7 @@ LEDX and Portable defibrillator in Medcases and Medbags, from 20 live PvE Shorel
 
 **Loose ammo gives every kind of round again.** SPT's loot dump processor leaves ammo out of an item's key, so a lone
 cartridge has key `"0"`: every round seen at a spot is counted as one entry, named after one of them, and the spot
-only ever drops that round (about 220 spots, 4.1 and every 5.0 build). How often the spot gives a round is right;
+only ever drops that round (about 220 spots in 4.1 and the early 5.0 builds; SPT ec4e26d lists rounds separately, which leaves 29 such spots on Labyrinth and 1 on Streets). How often the spot gives a round is right;
 which round is lost. Each SPT build names the entry after a different round really seen there, so the names over
 builds (`tools/ammo_labels.json`) are a sample of what these spots drop. Better Loot Tables splits the entry into one per
 round: spots named for a gun or caliber (Woods' MR-133 spots, Customs' 12x70 spot, Labyrinth's grenade spots) give

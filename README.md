@@ -5,7 +5,6 @@ More loot variety for SPT 5.0.
 Built on SPT 5.0's loot tables, and keeps everything in them. Where a loot spot or container is the same as it was in SPT 4.1, it also adds the rare items SPT 4.1's data saw there (built from far more raids). Anything new or changed in 1.x stays exactly as SPT 5.0 has it.
 
 - Rare items like LEDX can spawn where they should
-- Loose ammo spots give any ammo, not just one type
 - Poster spots can give any poster
 - Fewer empty crates, weapon boxes and safes
 
