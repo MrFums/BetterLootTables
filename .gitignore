@@ -1,0 +1,12 @@
+bin/
+obj/
+dist/
+__pycache__/
+# local paths, never in the repo
+spt-path.txt
+spt41-path.txt
+ammo-builds.txt
+# build work files (hundreds of MB, rebuilt by tools/build_blend.py)
+tools/blend/
+# local release notes
+BetterLootTables Files/

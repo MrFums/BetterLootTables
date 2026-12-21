@@ -1,0 +1,9 @@
+{
+  "looseLoot": true,
+  "containerLoot": true,
+  "fixEmptyPadlockedCrates": true,
+  "fixEmptyWeaponBoxes": true,
+  "fixEmptyContainers": true,
+  "checkSptData": true,
+  "maps": {}
+}
