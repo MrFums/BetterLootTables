@@ -2,10 +2,10 @@
 
 The detail behind the mod: how the tables are built, the numbers, and how to rebuild them.
 
-SPT 5.0's loot, sharpened with SPT 4.1's. A server mod for SPT 5.0.
+SPT 5.0's loot with SPT 4.1's loot data added where the two agree. A server mod for SPT 5.0.
 
-SPT 5.0's loot comes from about 460–620 raids a map on live 1.x (Ground Zero 267; SPT build ec4e26d, 18 Dec 2026). That's enough to see what BSG changed, but too few to
-catch rare loot: an item that turns up once in 500 raids may never be seen. SPT 4.1's comes from about 13,500 raids a
+SPT 5.0's loot comes from about 460–620 raids a map on live 1.x (Ground Zero 267; SPT build ec4e26d, 18 Dec 2026). That's plenty to see what BSG changed in 1.x, but an item that turns up once in 500 raids can easily go unseen at a given spot.
+SPT 4.1's comes from about 13,500 raids a
 map on 0.16.9. Every chance in both is a count over its raids, so each loot spot and container can be tested:
 
 - **BSG didn't change it** (within chance, with some leniency): 4.1's many raids set its chances, and items 5.0's
@@ -76,7 +76,7 @@ builds (`tools/ammo_labels.json`) are a sample of what these spots drop. Better 
 round: spots named for a gun or caliber (Woods' MR-133 spots, Customs' 12x70 spot, Labyrinth's grenade spots) give
 rounds of that caliber; the rest give any round 5.0 drops, weighted by how often builds named it, leaning a little
 toward the spot's own names. Checked on 20 live PvE Shoreline raids (37 loose rounds): live spots give nearly any
-round, as this does. Once SPT fixes its data there's nothing to split, and a rebuild leaves the spots alone.
+round, as this does. If SPT's data ever lists each round separately there's nothing to split, and a rebuild leaves the spots alone.
 
 **Containers that come out empty far too often are fixed.** 1.x's containers roll no items at all far more often
 than 0.16.9's: supply crates 20–24% on Woods and Lighthouse (1–5% in 4.1), weapon boxes 20–32% on five maps (0–5%),
