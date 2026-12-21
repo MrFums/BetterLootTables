@@ -1,6 +1,6 @@
 """Makes the release zip: dist/BetterLootTables-<version>.zip, unzipped into the SPT folder.
 
-  SPT_Runtime/user/mods/BetterLootTables/BetterLootTables.Server.dll, config.json, db/..., LICENSE, README.md
+  SPT_Runtime/user/mods/BetterLootTables/BetterLootTables.Server.dll, config.json, db/..., LICENSE
 
 Build first (py -I tools/build_blend.py, then dotnet build server -c Release). Stops if the zip would hold a local
 path, a PDB, or a map's data without its source.json.
@@ -29,8 +29,7 @@ def main():
     ver = version()
     files = [(os.path.join(BIN, "BetterLootTables.Server.dll"), DEST + "BetterLootTables.Server.dll"),
              (os.path.join(ROOT, "server", "config.json"), DEST + "config.json"),
-             (os.path.join(ROOT, "LICENSE"), DEST + "LICENSE"),
-             (os.path.join(ROOT, "README.md"), DEST + "README.md")]
+             (os.path.join(ROOT, "LICENSE"), DEST + "LICENSE")]
     db = os.path.join(ROOT, "server", "db")
     for dirpath, _, names in os.walk(db):
         for n in sorted(names):
