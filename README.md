@@ -17,7 +17,6 @@ Extract the zip into your SPT folder. Server only.
 All on by default, in `config.json`:
 - `looseLoot`, `containerLoot`: use the mod's loot
 - `fixEmptyContainers`, `fixEmptyPadlockedCrates`, `fixEmptyWeaponBoxes`: the empty container fixes
-- `checkSptData`: a map falls back to SPT's loot if an SPT update changes it
 - `maps`: turn off a map, e.g. `"maps": { "rezervbase": "off" }`
 
 [How it works](https://github.com/MrFums/BetterLootTables/blob/main/docs/HOW-IT-WORKS.md)

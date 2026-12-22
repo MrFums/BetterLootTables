@@ -4,7 +4,7 @@ The detail behind the mod: how the tables are built, the numbers, and how to reb
 
 SPT 5.0's loot with SPT 4.1's loot data added where the two agree. A server mod for SPT 5.0.
 
-SPT 5.0's loot comes from about 460–620 raids a map on live 1.x (Ground Zero 267; SPT build ec4e26d, 18 Dec 2026). That's plenty to see what BSG changed in 1.x, but an item that turns up once in 500 raids can easily go unseen at a given spot.
+SPT 5.0's loot comes from about 460–620 raids a map on live 1.x (Ground Zero 267; SPT 5.0.0). That's plenty to see what BSG changed in 1.x, but an item that turns up once in 500 raids can easily go unseen at a given spot.
 SPT 4.1's comes from about 13,500 raids a
 map on 0.16.9. Every chance in both is a count over its raids, so each loot spot and container can be tested:
 
@@ -68,7 +68,7 @@ Whole map, as one spot's few 5.0 raids can't show a ×1.5 change but a whole map
   and so are the likeliest unseen ones while a list has more items 5.0 never saw than chance explains.
 
 So the totals follow 1.x, and rare items 5.0's raids missed come back at 1.x's level. Loot value a raid ends up
-within −0% to +2% of 5.0's on every map from the blend alone (SPT 5.0 BE ec4e26d's data); the empty container fix
+within −0% to +2% of 5.0's on every map from the blend alone (SPT 5.0.0's data); the empty container fix
 adds 0–4% to container loot where containers came out empty too often, so 0% to +4% in all (`tools/changes.md`).
 
 Containers, per container type both versions have: each item gets 4.1's share, unless 5.0 differs beyond chance
@@ -119,11 +119,10 @@ transformers, still apply on top of Better Loot Tables' loot. If Better Loot Tab
 Any map can be switched off in `config.json` (`"maps": { "rezervbase": "off" }`), and `"looseLoot"` /
 `"containerLoot"` switch each kind off.
 
-**After an SPT update.** Better Loot Tables' files replace SPT's whole loot table, so on an SPT build with newer loot data
-they would put the older loot back. Each map's `db/<map>/source.json` records which SPT loot files it was built from
-(size and a hash of each file's ends: a few small reads at start, nothing parsed). A map whose SPT files differ keeps
-SPT's own loot, and the server log says so (`SPT's loot data has changed since this Better Loot Tables was built`). Update
-Better Loot Tables, or set `"checkSptData": false` to use it anyway.
+**After an SPT update.** Better Loot Tables' files replace SPT's whole loot table, and stay in use whatever SPT changes in
+its own: new loot data comes with an update of this mod. Items the game no longer knows are left out. Each map's
+`db/<map>/source.json` records which SPT loot files it was built from (size and a hash of each file's ends), only so the
+server log can say when SPT's have changed since.
 
 `tools/changes.md` (from `py -I tools/changes.py`) shows what changes: loot value a raid per map, notable items per
 map, and the biggest gains and drops.

@@ -1425,8 +1425,7 @@ def empty_fix(ctx, st4, st5):
 
 # ---- which SPT data a map was built from ---------------------------------------------------------------------------
 # db/<map>/source.json: a fingerprint of SPT's looseLoot.json and staticLoot.json the map was built from. The mod
-# checks it at start (the same fingerprint, a few reads, no parse) and leaves a map to SPT's own loot when SPT's
-# file is another one: BetterLootTables's file replaces SPT's whole table, so on a newer SPT it would put old loot back.
+# compares it at start (a few reads, no parse) only to log that SPT's data has changed since; its loot is used either way.
 FINGER_PART = 65536
 
 

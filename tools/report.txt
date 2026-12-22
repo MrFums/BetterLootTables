@@ -1,145 +1,145 @@
-bigmap: 5.0 493 raids vs 4.1 13985; 1440/1604 spots matched (scale x2.063); chance from 4.1 1369, kept 5.0's 71 (4 changed kind); 102624 item entries added back (40 spots capped), 30 spots added back; containers 26 types, 675 items added back, 468 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 5 container types
-    LEDX: 0.128 -> 0.145 a raid (loose)
+bigmap: 5.0 518 raids vs 4.1 13985; 1444/1608 spots matched (scale x2.062); chance from 4.1 1374, kept 5.0's 70 (5 changed kind); 101118 item entries added back (48 spots capped), 27 spots added back; containers 26 types, 645 items added back, 496 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 5 container types
+    LEDX: 0.126 -> 0.144 a raid (loose)
     9x19 M882: 0.005 -> 0.005 a raid (loose)
-    5.56 M856: 0.007 -> 0.008 a raid (loose)
-    Graphics card: 0.045 -> 0.047 a raid (loose)
-    Bitcoin: 0.354 -> 0.385 a raid (loose)
-    Defibrillator: 0.012 -> 0.01 a raid (loose)
-    TerraGroup Labs keycard: 0.173 -> 0.149 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Tools 30-100k x1.09 (26829/24546.8), Gear mods 10-30k x0.88 (18537/21071.9), Ammo packs 10-30k x1.18* (16588/14055.4), Functional mods 10-30k x0.83* (10938/13174.4), Vital parts 10-30k x0.85* (5769/6782.5), Food 30-100k x1.16* (7880/6777.9), Assault rifles 30-100k x1.34* (4623/3442.6), Ammo packs 30-100k x1.03 (2974/2882.1), Electronics 30-100k x1.21* (3279/2704.1), Building materials 30-100k x0.81* (2013/2470.3)
-    changed map-wide in 1.x (36 items; 5.0 seen / 4.1 predicted): M62 x0.0 (1/209.8), SP7 x0.02 (2/94.0), Lasermatch x0.02 (1/44.0), Master x0.44 (380/870.2), CSP x0.07 (3/40.0), RAM x0.13 (8/63.8), BT x5.69 (421/73.9), Plexiglass x1.85 (767/414.1), KEK x1.88 (673/358.1), Tagilla x0.36 (23/64.1), Ryzhy x0.38 (24/63.7), Code x0.48 (52/108.0), Reshala x0.39 (25/63.6), Scav x0.4 (25/63.0)
-    containers changed map-wide in 1.x (618 items; 5.0 seen / 4.1 predicted): TGlasses x0.22 (200/920.4), ComTac II x0.26 (225/855.6), PRS x0.38 (287/748.4), PS x0.38 (280/744.4), Unknown x0.46 (493/1062.9), PP x0.4 (298/741.4), G36 bott x5.09 (1180/232.0), PP-19-01 x0.39 (264/673.4), Green x0.28 (100/361.2), TSS AP x4.49 (1001/223.0), SP7 x0.37 (188/504.7), TP-200 x7.94 (908/114.4)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (328.9), IFAK (226.8), SOST (89.9), Data (77.5), Ded Moroz (61.7), M855A1 (34.8), Surv12 (31.9), Grizzly (28.0), M856A1 (22.9), BT (19.3), SSA AP (17.3), M995 (16.5)
-factory4_day: 5.0 513 raids vs 4.1 14022; 484/552 spots matched (scale x3.305); chance from 4.1 479, kept 5.0's 5 (0 changed kind); 20414 item entries added back (5 spots capped), 3 spots added back; containers 14 types, 1141 items added back, 176 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 2 container types
+    5.56 M856: 0.007 -> 0.007 a raid (loose)
+    Graphics card: 0.043 -> 0.045 a raid (loose)
+    Bitcoin: 0.348 -> 0.375 a raid (loose)
+    Defibrillator: 0.014 -> 0.011 a raid (loose)
+    TerraGroup Labs keycard: 0.174 -> 0.149 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Tools 30-100k x1.09 (28192/25782.4), Gear mods 10-30k x0.88 (19463/22130.2), Ammo packs 10-30k x1.18* (17473/14761.3), Functional mods 10-30k x0.83* (11522/13836.3), Vital parts 10-30k x0.85* (6070/7123.2), Food 30-100k x1.17* (8293/7118.3), Assault rifles 30-100k x1.34* (4842/3615.5), Ammo packs 30-100k x1.03 (3129/3026.8), Electronics 30-100k x1.22* (3464/2839.9), Building materials 30-100k x0.81* (2105/2594.3)
+    changed map-wide in 1.x (41 items; 5.0 seen / 4.1 predicted): M62 x0.0 (1/217.1), SP7 x0.02 (2/97.6), Lasermatch x0.02 (1/46.5), Master x0.43 (393/914.4), CSP x0.07 (3/42.0), RAM x0.13 (9/67.0), BT x5.67 (441/77.8), Plexiglass x1.84 (801/434.9), KEK x1.89 (712/376.3), Tagilla x0.34 (23/67.2), Ryzhy x0.36 (24/66.7), Code x0.47 (52/111.6), Reshala x0.38 (25/66.6), Scav x0.38 (25/65.9)
+    containers changed map-wide in 1.x (641 items; 5.0 seen / 4.1 predicted): TGlasses x0.22 (214/966.7), ComTac II x0.26 (237/898.7), PRS x0.38 (301/785.7), PS x0.38 (300/781.5), Unknown x0.46 (518/1118.0), PP x0.4 (310/778.3), G36 bott x5.11 (1243/243.3), PP-19-01 x0.39 (274/707.0), Green x0.28 (105/379.2), TSS AP x4.47 (1046/233.9), SP7 x0.37 (198/529.8), TP-200 x8.03 (963/120.0)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (346.7), IFAK (238.9), SOST (94.6), Data (80.2), Ded Moroz (64.7), M855A1 (36.7), Surv12 (33.7), Grizzly (29.4), M856A1 (24.2), BT (20.4), SSA AP (18.3), M995 (17.5)
+factory4_day: 5.0 538 raids vs 4.1 14022; 486/554 spots matched (scale x3.317); chance from 4.1 480, kept 5.0's 6 (0 changed kind); 20089 item entries added back (5 spots capped), 3 spots added back; containers 14 types, 1091 items added back, 175 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 2 container types
     Graphics card: 0.0 -> 0.001 a raid (loose)
-    Bitcoin: 0.005 -> 0.005 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.61* (8319/13682.7), Tools 30-100k x1.19* (3256/2741.5), Building materials 30-100k x1.09 (2368/2169.8), Gear mods 10-30k x0.74* (1429/1925.1), Household materials 30-100k x0.85* (1196/1405.9), Others 30-100k x0.72* (810/1120.5), Electronics 30-100k x1.16 (422/363.4), Assault rifles 30-100k x1.91* (498/261.3), Household materials 10-30k x0.96 (194/201.4), Functional mods 30-100k x0.93 (181/195.0)
-    changed map-wide in 1.x (7 items; 5.0 seen / 4.1 predicted): Scdr. x0.22 (33/150.8), SFormance x0.08 (3/37.0), Wrench x0.39 (94/242.9), M855 x0.32 (10/31.0), L&F scdr. x0.63 (110/175.5), AK-74M x2.16 (30/13.9), B-12 x4.77 (8/1.7)
-    containers changed map-wide in 1.x (454 items; 5.0 seen / 4.1 predicted): PP x0.04 (13/325.5), T x0.02 (4/220.0), PS x0.04 (14/320.9), PPT x0.01 (1/147.7), PRS x0.06 (18/324.7), SP8 x0.02 (3/167.6), PS12A x0.01 (1/109.3), SP7 x0.04 (9/211.4), BT x0.02 (3/122.4), T-45M1 x0.03 (5/151.2), PBM x0.03 (4/148.6), PE x0.03 (5/148.2)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (33.7), IFAK (25.3), SOST (22.1), AKS-74N (8.2), TOZ-106 (6.6), M855A1 (6.3)
-factory4_night: 5.0 473 raids vs 4.1 14000; 490/557 spots matched (scale x2.959); chance from 4.1 480, kept 5.0's 10 (0 changed kind); 22201 item entries added back (3 spots capped), 8 spots added back; containers 14 types, 1122 items added back, 203 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 2 container types
-    LEDX: 0.083 -> 0.051 a raid (loose)
-    Graphics card: 0.0 -> 0.002 a raid (loose)
-    Bitcoin: 0.003 -> 0.002 a raid (loose)
-    TerraGroup Labs keycard: 0.11 -> 0.111 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.62* (8637/13868.3), Building materials 30-100k x1.08 (3690/3429.7), Tools 30-100k x1.15* (2814/2441.4), Gear mods 10-30k x0.73* (1435/1965.2), Household materials 30-100k x0.85* (1355/1591.0), Others 30-100k x0.67* (825/1232.3), Assault rifles 30-100k x1.8* (558/309.7), Electronics 30-100k x1.14 (291/256.3), Functional mods 30-100k x0.78* (170/218.9), Injury treatment 10-30k x1.14 (187/164.1)
-    changed map-wide in 1.x (10 items; 5.0 seen / 4.1 predicted): Scdr. x0.22 (37/165.0), Wrench x0.34 (92/272.7), SFormance x0.12 (4/34.1), Master x0.63 (105/167.1), L&F scdr. x0.66 (126/192.0), AKS-74UN x1.99 (36/18.1), RGD-5 x2.19 (24/10.9), G36 bott x7.37 (10/1.4), 6L31 x4.9 (7/1.4), DP x8.45 (5/0.6)
-    containers changed map-wide in 1.x (507 items; 5.0 seen / 4.1 predicted): PRS x0.02 (6/397.1), PS x0.03 (13/401.0), PP x0.03 (12/391.0), T x0.02 (5/272.9), PS x0.02 (6/269.6), SP7 x0.02 (6/262.8), LPS x0.02 (5/209.9), Green x0.01 (2/134.6), Soap x0.18 (174/966.0), PPT x0.02 (3/183.8), SP-6 x0.02 (4/170.7), T-45M1 x0.03 (6/186.3)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (35.4), SOST (27.1), IFAK (26.1), M855A1 (8.1), Data (7.6)
-interchange: 5.0 487 raids vs 4.1 14032; 2857/3997 spots matched (scale x2.271); chance from 4.1 2752, kept 5.0's 105 (16 changed kind); 171915 item entries added back (43 spots capped), 25 spots added back; containers 20 types, 494 items added back, 227 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 3 container types
-    LEDX: 1.097 -> 1.115 a raid (loose)
-    Graphics card: 0.51 -> 0.557 a raid (loose)
-    Bitcoin: 0.154 -> 0.179 a raid (loose)
-    Defibrillator: 1.268 -> 1.288 a raid (loose)
-    Grizzly: 1.389 -> 1.491 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Gear mods 10-30k x0.84* (31001/37063.1), Ammo packs 10-30k x0.95 (25245/26555.9), Electronics 30-100k x1.0 (16136/16074.6), Food 30-100k x1.26* (14954/11912.5), Tools 30-100k x1.29* (10380/8061.5), Ammo packs 30-100k x0.88 (6828/7735.7), Drinks 30-100k x1.14 (7808/6870.0), Building materials 30-100k x1.2* (6371/5316.3), Household materials 30-100k x1.55* (5690/3668.8), Armor plates 30-100k x1.02 (3411/3329.5)
-    changed map-wide in 1.x (49 items; 5.0 seen / 4.1 predicted): RAM x0.14 (62/446.9), Chlorine x0.41 (208/505.9), XPS3-2 x0.08 (3/37.1), XPS3-0 x0.13 (5/39.9), Morphine x0.63 (367/582.2), Alkali x0.69 (565/821.8), SFormance x0.31 (24/78.1), MCX x0.42 (57/136.1), GoldenStar x2.97 (256/86.2), Ibuprofen x2.44 (244/99.8), AFAK x2.42 (244/100.8), Vaseline x2.42 (238/98.5), 2A2-(b-TG) x2.46 (224/91.2), Alu splint x2.27 (234/103.1)
-    containers changed map-wide in 1.x (276 items; 5.0 seen / 4.1 predicted): Soap x0.48 (1783/3686.9), TGlasses x0.34 (357/1063.6), ComTac II x0.33 (309/940.6), G36 bott x4.97 (1773/356.8), TSS AP x4.12 (1013/246.0), DGS x3.7 (1047/282.6), Flechette x3.55 (1025/288.6), Green x0.35 (101/285.1), ADO P4 x0.38 (121/314.6), PP-19-01 x0.52 (325/629.2), Glock 17 x0.51 (274/539.5), APS x0.47 (178/375.4)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (426.6), IFAK (365.7), Adrenaline (362.5), SOST (164.7), SJ6 (97.1), Zagustin (83.9), Surv12 (83.9), Perfotoran (83.8), Propital (83.3), Meldonin (82.0), Trimadol (81.5), M995 (72.3)
-laboratory: 5.0 619 raids vs 4.1 13990; 1302/1425 spots matched (scale x1.863); chance from 4.1 1262, kept 5.0's 40 (1 changed kind); 53423 item entries added back (48 spots capped), 12 spots added back; containers 17 types, 896 items added back, 79 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 2 container types
-    LEDX: 1.652 -> 1.617 a raid (loose)
-    Graphics card: 0.487 -> 0.547 a raid (loose)
-    Bitcoin: 2.17 -> 2.128 a raid (loose)
+    Bitcoin: 0.004 -> 0.004 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.61* (8720/14403.1), Tools 30-100k x1.18* (3409/2885.9), Building materials 30-100k x1.1 (2508/2284.0), Gear mods 10-30k x0.74* (1500/2026.4), Household materials 30-100k x0.86* (1270/1480.0), Others 30-100k x0.72* (845/1179.5), Electronics 30-100k x1.17 (449/382.6), Assault rifles 30-100k x1.89* (521/275.0), Household materials 10-30k x0.96 (204/212.0), Functional mods 30-100k x0.91 (186/205.3)
+    changed map-wide in 1.x (7 items; 5.0 seen / 4.1 predicted): Scdr. x0.22 (35/159.2), SFormance x0.08 (3/38.8), Wrench x0.39 (100/256.8), M855 x0.31 (10/32.4), L&F scdr. x0.62 (114/184.2), AK-74M x2.15 (31/14.4), B-12 x4.53 (8/1.8)
+    containers changed map-wide in 1.x (465 items; 5.0 seen / 4.1 predicted): PP x0.04 (14/341.5), T x0.02 (5/230.8), PS x0.04 (14/336.7), PPT x0.01 (1/155.0), PRS x0.05 (18/340.6), SP8 x0.02 (4/175.8), PS12A x0.01 (1/114.7), SP7 x0.04 (9/221.7), BT x0.02 (3/128.4), T-45M1 x0.03 (5/158.7), PBM x0.03 (4/155.9), PE x0.03 (5/155.5)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (35.6), IFAK (26.7), SOST (23.1), AKS-74N (8.6), TOZ-106 (6.8), M855A1 (6.5)
+factory4_night: 5.0 490 raids vs 4.1 14000; 490/557 spots matched (scale x2.963); chance from 4.1 481, kept 5.0's 9 (0 changed kind); 21956 item entries added back (4 spots capped), 8 spots added back; containers 14 types, 1096 items added back, 210 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 2 container types
+    LEDX: 0.085 -> 0.052 a raid (loose)
+    Graphics card: 0.0 -> 0.001 a raid (loose)
+    Bitcoin: 0.002 -> 0.002 a raid (loose)
+    TerraGroup Labs keycard: 0.111 -> 0.112 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.62* (8929/14385.3), Building materials 30-100k x1.08 (3826/3557.6), Tools 30-100k x1.15* (2913/2532.4), Gear mods 10-30k x0.73* (1489/2038.4), Household materials 30-100k x0.85* (1408/1650.3), Others 30-100k x0.68* (863/1278.3), Assault rifles 30-100k x1.81* (581/321.2), Electronics 30-100k x1.14 (304/265.9), Functional mods 30-100k x0.78* (176/227.1), Injury treatment 10-30k x1.14 (194/170.3)
+    changed map-wide in 1.x (10 items; 5.0 seen / 4.1 predicted): Scdr. x0.23 (39/171.1), Wrench x0.33 (94/283.0), SFormance x0.11 (4/35.2), Master x0.61 (106/172.9), L&F scdr. x0.64 (127/198.6), AKS-74UN x2.01 (38/18.9), G36 bott x8.39 (12/1.4), BT x3.11 (14/4.5), 6L31 x4.73 (7/1.5), DP x8.23 (5/0.6)
+    containers changed map-wide in 1.x (511 items; 5.0 seen / 4.1 predicted): PRS x0.01 (6/411.6), PS x0.03 (13/415.7), PP x0.03 (12/405.3), T x0.02 (5/282.8), PS x0.02 (6/279.4), SP7 x0.03 (8/272.4), LPS x0.02 (5/217.6), Green x0.01 (2/139.5), Soap x0.18 (181/1001.3), PPT x0.02 (3/190.5), SP-6 x0.02 (4/176.9), BT x0.02 (4/160.2)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (36.4), SOST (27.9), IFAK (26.9), M855A1 (8.3), Data (7.8)
+interchange: 5.0 524 raids vs 4.1 14032; 2858/3999 spots matched (scale x2.268); chance from 4.1 2742, kept 5.0's 116 (15 changed kind); 170285 item entries added back (41 spots capped), 25 spots added back; containers 20 types, 460 items added back, 249 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 3 container types
+    LEDX: 1.088 -> 1.112 a raid (loose)
+    Graphics card: 0.518 -> 0.555 a raid (loose)
+    Bitcoin: 0.165 -> 0.189 a raid (loose)
+    Defibrillator: 1.272 -> 1.288 a raid (loose)
+    Grizzly: 1.37 -> 1.474 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Gear mods 10-30k x0.84* (33373/39829.4), Ammo packs 10-30k x0.95 (27148/28537.9), Electronics 30-100k x1.0 (17360/17274.4), Food 30-100k x1.26* (16088/12801.6), Tools 30-100k x1.29* (11203/8663.2), Ammo packs 30-100k x0.89 (7360/8313.1), Drinks 30-100k x1.14 (8419/7382.8), Building materials 30-100k x1.2* (6850/5713.1), Household materials 30-100k x1.57* (6182/3942.6), Armor plates 30-100k x1.02 (3659/3578.0)
+    changed map-wide in 1.x (52 items; 5.0 seen / 4.1 predicted): RAM x0.15 (71/479.9), Chlorine x0.4 (223/560.6), XPS3-2 x0.1 (4/40.0), XPS3-0 x0.12 (5/42.9), Alkali x0.67 (599/897.5), Morphine x0.63 (398/629.9), SFormance x0.29 (24/84.0), GoldenStar x2.92 (269/92.1), MCX x0.44 (64/144.7), Ibuprofen x2.42 (258/106.7), Vaseline x2.43 (256/105.5), AFAK x2.37 (256/107.8), 2A2-(b-TG) x2.46 (240/97.5), Alu splint x2.3 (254/110.2)
+    containers changed map-wide in 1.x (296 items; 5.0 seen / 4.1 predicted): Soap x0.49 (1934/3963.6), TGlasses x0.34 (387/1143.9), ComTac II x0.32 (328/1011.8), G36 bott x4.95 (1898/383.5), DGS x3.74 (1134/303.2), TSS AP x4.07 (1075/263.9), Flechette x3.55 (1099/309.6), Green x0.34 (105/306.3), ADO P4 x0.37 (126/338.2), PP-19-01 x0.52 (353/676.3), Glock 17 x0.51 (297/579.9), APS x0.48 (193/403.6)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (460.4), IFAK (394.4), Adrenaline (391.5), SOST (177.2), SJ6 (103.9), Zagustin (89.8), Surv12 (89.7), Perfotoran (89.4), Propital (89.1), Meldonin (87.6), Trimadol (87.0), M995 (78.0)
+laboratory: 5.0 646 raids vs 4.1 13990; 1302/1426 spots matched (scale x1.858); chance from 4.1 1257, kept 5.0's 45 (1 changed kind); 52574 item entries added back (48 spots capped), 12 spots added back; containers 17 types, 863 items added back, 76 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 2 container types
+    LEDX: 1.655 -> 1.614 a raid (loose)
+    Graphics card: 0.481 -> 0.54 a raid (loose)
+    Bitcoin: 2.158 -> 2.097 a raid (loose)
     Grizzly: 0.605 -> 0.632 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Valuables >100k x0.83* (14187/17085.2), Injectors 30-100k x1.35* (19982/14831.4), Ammo packs 30-100k x0.97 (12695/13097.6), Functional mods 10-30k x0.97 (11783/12195.2), Functional mods 30-100k x0.87* (10130/11702.2), Gear mods 10-30k x0.97 (7406/7655.2), Tools 30-100k x1.46* (9338/6384.8), Ammo packs 10-30k x1.77* (8517/4800.8), Medical supplies 30-100k x1.61* (3406/2116.0), Others 30-100k x1.03 (2167/2105.0)
-    changed map-wide in 1.x (34 items; 5.0 seen / 4.1 predicted): M855 x0.04 (2/46.3), Adrenaline x0.55 (501/911.4), SFormance x2.68 (436/162.6), ADO P4 x0.32 (31/96.2), HAMR x0.35 (31/89.7), Crackers x0.34 (28/82.3), Humpback x0.27 (14/51.9), Pickles x12.01 (141/11.7), Slickers x0.32 (18/55.5), Mayo x0.56 (101/179.7), RAM x2.47 (179/72.5), 553 x0.45 (41/91.1), Herring x0.39 (23/58.6), Alyonka x0.39 (23/58.4)
-    containers changed map-wide in 1.x (53 items; 5.0 seen / 4.1 predicted): Soap x0.33 (728/2212.6), ComTac II x0.14 (84/588.9), TGlasses x0.22 (146/652.7), G36 bott x4.93 (851/172.6), Adrenaline x3.68 (565/153.3), Meds x0.79 (3493/4401.3), TSS AP x4.69 (469/99.9), Flechette x3.97 (491/123.7), SJ6 x0.47 (186/399.5), RAM x0.77 (2026/2639.1), DGS x3.45 (402/116.7), MedTools x0.81 (2688/3316.3)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): Cultist (284.5), Killa (282.1), Scav (280.8), Mutkevich (280.8), BEAR (279.5), Ryzhy (278.9), Ded Moroz (276.9), Reshala (276.7), Den (276.4), Tagilla (274.5), USEC (269.3), Ornament (18.3)
-labyrinth: 5.0 463 raids vs 4.1 9561; 340/403 spots matched (scale x1.539); chance from 4.1 338, kept 5.0's 2 (0 changed kind); 15563 item entries added back (0 spots capped), 1 spots added back; containers 7 types, 89 items added back, 5 kept 5.0's; loose ammo spots split 29 (left 0); empty share back to 4.1's in 1 container types
-    Graphics card: 0.706 -> 0.762 a raid (loose)
-    Bitcoin: 0.725 -> 0.745 a raid (loose)
-    Defibrillator: 0.746 -> 0.723 a raid (loose)
-    Grizzly: 0.846 -> 0.851 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Valuables 30-100k x0.99 (25120/25494.5), Electronics 30-100k x1.08 (12706/11767.8), Injectors 30-100k x1.0 (5911/5890.0), Mechanical keys <10k x0.65* (2315/3563.2), Special equipment <10k x0.65* (1389/2137.9), Storage containers >100k x1.75* (213/121.7), Household materials 30-100k x1.1 (88/80.2), Drinks 10-30k x2.14* (159/74.4), Info items >100k x1.83* (113/61.9), Tarko figurines >100k x1.76* (64/36.4)
-    changed map-wide in 1.x (12 items; 5.0 seen / 4.1 predicted): M441 x0.28 (86/303.4), M381 x0.33 (122/364.8), M433 x0.33 (104/312.9), USB-A x0.5 (57/113.1), Caps x0.61 (76/125.6), Adrenaline x1.69 (184/109.0), Horse x0.54 (42/78.4), Hot Rod x0.6 (63/104.8), DVD x0.61 (67/110.4), Bulb x0.68 (86/126.8), Pass x0.8 (284/353.4), Therm. x0.81 (293/363.0)
-    containers changed map-wide in 1.x (8 items; 5.0 seen / 4.1 predicted): TSS AP x4.68 (230/49.1), DGS x4.08 (235/57.7), Flechette x4.1 (230/56.1), G36 bott x4.09 (93/22.8), PFilter x1.54 (141/91.7), AP-20 x1.94 (36/18.5), AKMS x2.96 (14/4.7), Hybrid x716.28 (46/0.1)
-lighthouse: 5.0 527 raids vs 4.1 13977; 3365/4029 spots matched (scale x3.891); chance from 4.1 3123, kept 5.0's 242 (80 changed kind); 284920 item entries added back (82 spots capped), 3 spots added back; containers 24 types, 387 items added back, 357 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 9 container types
-    Graphics card: 0.519 -> 0.555 a raid (loose)
-    Bitcoin: 1.991 -> 1.997 a raid (loose)
-    Grizzly: 0.63 -> 0.613 a raid (loose)
-    TerraGroup Labs keycard: 0.023 -> 0.023 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x1.04 (181927/175721.1), Gear mods 10-30k x0.6* (63427/106446.1), Ammo packs 30-100k x0.93 (89775/97049.1), Tools 30-100k x2.26* (62594/27673.3), Building materials 30-100k x1.53* (24156/15737.9), Ammo packs <10k x0.54* (8499/15640.2), Valuables >100k x1.94* (30179/15525.1), Electronics 30-100k x1.8* (24809/13820.8), Functional mods 10-30k x0.58* (7341/12584.8), Food 30-100k x3.35* (33017/9849.9)
-    changed map-wide in 1.x (224 items; 5.0 seen / 4.1 predicted): 2A2-(b-TG) x0.4 (1090/2694.7), M.U.L.E. x0.42 (1137/2716.4), Trimadol x0.44 (1188/2703.2), L1 x0.44 (1179/2698.3), Meldonin x0.45 (1200/2686.2), RAM x0.13 (46/366.0), BT x6.73 (2568/381.6), M855 x5.29 (2436/460.8), Mines x0.05 (3/54.7), Alu splint x0.42 (265/627.3), Egg x0.55 (701/1267.7), AFAK x0.45 (278/624.6), Badge x0.57 (709/1249.0), OFZ x0.57 (697/1217.1)
-    containers changed map-wide in 1.x (460 items; 5.0 seen / 4.1 predicted): TGlasses x0.21 (312/1459.4), ComTac II x0.2 (268/1370.6), Soap x0.37 (1256/3374.0), TP-200 x15.28 (4011/262.6), MTube x7.3 (2129/291.7), G36 bott x5.41 (1794/331.7), TSS AP x3.82 (1363/356.7), DGS x3.16 (1350/427.5), Flechette x2.98 (1320/442.6), Cyclon x7.16 (970/135.4), Green x0.35 (118/340.5), M.U.L.E. x0.05 (2/37.4)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): Ded Moroz (107.6), Ornament (61.4), Ornament (49.1), Green (48.1), #21WS (32.6), Black (32.1), #11SR (28.3), Violet (28.3), Data (26.0), Blue (18.2), Keys (17.7), WZ (17.7)
-rezervbase: 5.0 518 raids vs 4.1 13948; 3603/3763 spots matched (scale x3.373); chance from 4.1 3286, kept 5.0's 317 (1 changed kind); 196781 item entries added back (25 spots capped), 83 spots added back; containers 19 types, 639 items added back, 524 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 1 container types
-    9x19 M882: 0.01 -> 0.009 a raid (loose)
-    5.56 M856: 0.041 -> 0.039 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Valuables >100k x0.83* (14797/17789.4), Injectors 30-100k x1.35* (20868/15439.9), Ammo packs 30-100k x0.97 (13242/13634.9), Functional mods 10-30k x0.97 (12303/12697.1), Functional mods 30-100k x0.87* (10568/12212.6), Gear mods 10-30k x0.97 (7729/7969.2), Tools 30-100k x1.47* (9769/6646.7), Ammo packs 10-30k x1.77* (8869/4997.8), Medical supplies 30-100k x1.61* (3550/2202.8), Others 30-100k x1.04 (2272/2191.3)
+    changed map-wide in 1.x (35 items; 5.0 seen / 4.1 predicted): M855 x0.04 (2/48.2), Adrenaline x0.56 (533/956.2), SFormance x2.69 (456/169.5), ADO P4 x0.32 (32/100.4), HAMR x0.34 (32/93.5), Crackers x0.34 (29/85.9), Humpback x0.26 (14/54.1), Slickers x0.31 (18/57.7), Pickles x11.54 (141/12.2), RAM x2.46 (184/74.9), Mayo x0.57 (107/187.6), 553 x0.46 (44/95.1), Tushonka x0.42 (32/75.7), Alyonka x0.39 (24/60.8)
+    containers changed map-wide in 1.x (58 items; 5.0 seen / 4.1 predicted): Soap x0.33 (763/2304.6), ComTac II x0.15 (90/614.2), TGlasses x0.23 (156/680.6), G36 bott x4.93 (885/179.5), Adrenaline x3.64 (581/159.7), Meds x0.79 (3631/4587.8), SJ6 x0.46 (190/416.2), Flechette x4.02 (516/128.4), TSS AP x4.68 (485/103.7), RAM x0.77 (2130/2753.5), DGS x3.46 (419/121.2), MedTools x0.81 (2802/3457.1)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): Cultist (296.9), Killa (294.3), Scav (293.1), Mutkevich (292.9), BEAR (291.8), Ryzhy (291.2), Ded Moroz (288.9), Reshala (288.7), Den (288.4), Tagilla (286.5), USEC (281.1), Ornament (19.1)
+labyrinth: 5.0 499 raids vs 4.1 9561; 340/403 spots matched (scale x1.532); chance from 4.1 337, kept 5.0's 3 (0 changed kind); 15009 item entries added back (0 spots capped), 1 spots added back; containers 7 types, 84 items added back, 4 kept 5.0's; loose ammo spots split 24 (left 0); empty share back to 4.1's in 1 container types
+    Graphics card: 0.737 -> 0.772 a raid (loose)
+    Bitcoin: 0.733 -> 0.677 a raid (loose)
+    Defibrillator: 0.75 -> 0.709 a raid (loose)
+    Grizzly: 0.831 -> 0.851 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Valuables 30-100k x0.99 (27029/27341.4), Electronics 30-100k x1.08 (13646/12620.3), Injectors 30-100k x1.01 (6357/6316.7), Mechanical keys <10k x0.65* (2495/3821.3), Special equipment <10k x0.65* (1497/2292.8), Storage containers >100k x1.74* (227/130.5), Household materials 30-100k x1.12 (96/86.0), Drinks 10-30k x2.14* (171/79.8), Info items >100k x1.78* (118/66.3), Tarko figurines >100k x1.74* (68/39.1)
+    changed map-wide in 1.x (13 items; 5.0 seen / 4.1 predicted): M441 x0.28 (91/325.4), M381 x0.35 (136/392.4), M433 x0.33 (110/337.3), USB-A x0.52 (63/121.6), Caps x0.61 (82/135.1), Adrenaline x1.67 (195/116.9), Hot Rod x0.6 (68/112.7), DVD x0.61 (72/118.7), Horse x0.56 (47/84.4), Wrench x0.64 (75/117.0), Therm. x0.82 (320/390.6), Pass x0.82 (311/380.3), RAM x1.31 (184/140.3)
+    containers changed map-wide in 1.x (9 items; 5.0 seen / 4.1 predicted): TSS AP x4.72 (250/53.0), DGS x4.11 (256/62.3), Flechette x4.19 (254/60.6), G36 bott x4.12 (101/24.5), PFilter x1.5 (148/98.6), AP-20 x1.85 (37/20.0), TA01NSN x2.59 (19/7.3), AKMS x2.95 (15/5.1), Hybrid x722.25 (50/0.1)
+lighthouse: 5.0 562 raids vs 4.1 13977; 3366/4030 spots matched (scale x3.894); chance from 4.1 3126, kept 5.0's 240 (80 changed kind); 278504 item entries added back (83 spots capped), 2 spots added back; containers 24 types, 370 items added back, 390 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 9 container types
+    Graphics card: 0.517 -> 0.573 a raid (loose)
+    Bitcoin: 1.967 -> 1.969 a raid (loose)
+    Grizzly: 0.633 -> 0.617 a raid (loose)
+    TerraGroup Labs keycard: 0.024 -> 0.023 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x1.03 (194084/187555.1), Gear mods 10-30k x0.6* (67648/113515.6), Ammo packs 30-100k x0.92 (95776/103584.4), Tools 30-100k x2.26* (66847/29536.9), Building materials 30-100k x1.53* (25768/16797.8), Ammo packs <10k x0.54* (9067/16693.5), Valuables >100k x1.94* (32175/16570.6), Electronics 30-100k x1.79* (26410/14751.6), Functional mods 10-30k x0.58* (7848/13420.6), Food 30-100k x3.35* (35202/10513.3)
+    changed map-wide in 1.x (232 items; 5.0 seen / 4.1 predicted): 2A2-(b-TG) x0.4 (1167/2884.5), M.U.L.E. x0.42 (1214/2911.3), L1 x0.43 (1258/2894.9), Trimadol x0.44 (1274/2895.7), Meldonin x0.45 (1294/2877.9), RAM x0.13 (50/389.3), BT x6.74 (2745/407.1), M855 x5.29 (2599/491.7), Mines x0.05 (3/58.8), Egg x0.54 (736/1351.7), Alu splint x0.42 (279/669.1), Surv12 x0.45 (301/667.3), AFAK x0.45 (299/667.0), Badge x0.57 (756/1331.2)
+    containers changed map-wide in 1.x (479 items; 5.0 seen / 4.1 predicted): TGlasses x0.21 (329/1553.9), ComTac II x0.2 (287/1459.3), Soap x0.37 (1332/3602.6), TP-200 x15.19 (4263/280.7), MTube x7.3 (2277/311.9), G36 bott x5.41 (1912/353.4), TSS AP x3.81 (1447/379.6), DGS x3.17 (1441/454.9), Flechette x3.03 (1425/470.9), Cyclon x7.11 (1029/144.7), Green x0.35 (128/362.7), M.U.L.E. x0.05 (2/40.0)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): Ded Moroz (114.5), Ornament (65.9), Ornament (52.4), Green (51.5), #21WS (35.1), Black (34.3), #11SR (30.4), Violet (30.4), Data (27.8), Blue (19.5), Keys (18.8), WZ (18.8)
+rezervbase: 5.0 555 raids vs 4.1 13948; 3609/3769 spots matched (scale x3.306); chance from 4.1 3229, kept 5.0's 380 (1 changed kind); 192829 item entries added back (55 spots capped), 81 spots added back; containers 19 types, 603 items added back, 562 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 1 container types
+    9x19 M882: 0.013 -> 0.012 a raid (loose)
+    5.56 M856: 0.038 -> 0.039 a raid (loose)
     Graphics card: 0.038 -> 0.061 a raid (loose)
-    Bitcoin: 0.575 -> 0.68 a raid (loose)
-    Grizzly: 0.221 -> 0.21 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x1.11 (107577/96948.5), Gear mods 10-30k x0.71* (32188/45309.5), Functional mods 10-30k x0.79* (34399/43718.0), Ammo packs 30-100k x1.22* (13697/11245.2), Assault rifles 30-100k x1.13 (9754/8598.3), Food 30-100k x1.09 (7394/6792.6), Electronics 30-100k x1.63* (9430/5783.9), Tools 30-100k x1.77* (7334/4144.1), Others 30-100k x0.87* (3213/3698.7), Household materials 30-100k x1.56* (4662/2996.2)
-    changed map-wide in 1.x (192 items; 5.0 seen / 4.1 predicted): PstM x0.0 (1/248.0), M386 x0.01 (3/253.1), UCW x0.02 (4/245.6), Hawk JSP x0.02 (4/242.8), BCP FMJ x0.02 (4/238.4), Adrenaline x0.15 (136/921.1), Grizzly 40 x0.03 (7/246.5), BT x7.28 (3121/428.9), RAM x0.11 (30/263.3), M855 x5.81 (368/63.3), BZhT x0.64 (469/730.3), FMJ x0.35 (36/103.9), PSO x0.38 (45/117.6), Tushonka x0.57 (194/342.5)
-    containers changed map-wide in 1.x (634 items; 5.0 seen / 4.1 predicted): ComTac II x0.12 (129/1076.4), TGlasses x0.15 (174/1140.2), TP-200 x18.39 (5446/296.1), PS x0.19 (143/744.9), PRS x0.21 (152/737.1), PP x0.23 (164/726.6), SP7 x0.19 (96/493.6), T x0.2 (103/504.1), MTube x6.99 (2268/324.3), PPT x0.19 (67/355.2), PS x0.25 (124/493.9), LPS x0.22 (87/391.2)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): Ded Moroz (72.9), PB supp. (56.5), Ornament (23.3), MPL-50 (13.5)
-sandbox: 5.0 267 raids vs 4.1 13842; 1229/1320 spots matched (scale x1.72); chance from 4.1 1229, kept 5.0's 0 (0 changed kind); 12847 item entries added back (0 spots capped), 3 spots added back; containers 25 types, 3018 items added back, 378 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 1 container types
+    Bitcoin: 0.577 -> 0.599 a raid (loose)
+    Grizzly: 0.231 -> 0.259 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x1.13 (115294/101823.8), Gear mods 10-30k x0.71* (34435/48218.2), Functional mods 10-30k x0.8* (36899/45922.5), Ammo packs 30-100k x1.24* (14678/11812.4), Assault rifles 30-100k x1.15 (10467/9139.8), Food 30-100k x1.1 (7877/7133.4), Electronics 30-100k x1.67* (10147/6074.2), Tools 30-100k x1.81* (7892/4352.1), Others 30-100k x0.89 (3461/3884.3), Household materials 30-100k x1.6* (5026/3146.5)
+    changed map-wide in 1.x (202 items; 5.0 seen / 4.1 predicted): M386 x0.01 (3/271.8), PstM x0.01 (2/267.9), UCW x0.01 (4/267.7), Hawk JSP x0.02 (4/264.1), BCP FMJ x0.02 (4/253.1), Adrenaline x0.15 (149/987.2), Grizzly 40 x0.03 (7/264.4), BT x7.32 (3361/459.5), RAM x0.12 (33/283.0), M855 x5.78 (392/67.8), BZhT x0.64 (504/782.2), Tushonka x0.56 (206/365.6), FMJ x0.35 (39/111.4), Whiskey x0.34 (35/102.3)
+    containers changed map-wide in 1.x (650 items; 5.0 seen / 4.1 predicted): ComTac II x0.12 (137/1154.1), TGlasses x0.15 (179/1222.5), TP-200 x18.41 (5842/317.3), PS x0.19 (154/798.8), PRS x0.2 (161/790.4), PP x0.23 (178/779.1), SP7 x0.19 (101/529.3), T x0.2 (107/540.6), MTube x7.04 (2448/347.6), LPS x0.21 (90/419.5), PS x0.25 (131/529.6), PPT x0.2 (75/380.9)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): Ded Moroz (77.8), PB supp. (60.7), Ornament (25.0), MPL-50 (14.6)
+sandbox: 5.0 267 raids vs 4.1 13842; 1229/1320 spots matched (scale x1.72); chance from 4.1 1229, kept 5.0's 0 (0 changed kind); 12847 item entries added back (0 spots capped), 3 spots added back; containers 25 types, 3019 items added back, 379 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 1 container types
     spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.95 (32161/33718.3), Household materials 10-30k x0.98 (13839/14056.7), Food 10-30k x0.97 (4429/4585.2), Tools 30-100k x1.38* (3962/2871.5), Drinks 30-100k x2.24* (1793/799.0), Food 30-100k x1.6* (1246/777.5), Others 30-100k x1.09 (729/666.7), Functional mods 10-30k x0.89 (230/257.8), Building materials 30-100k x0.84 (170/201.9), Ammo packs <10k x1.34* (209/156.0)
     changed map-wide in 1.x (9 items; 5.0 seen / 4.1 predicted): PP x1.36 (233/171.4), Powerbank x1.29 (311/240.6), Tarker x1.16 (702/602.6), Sugar x1.44 (127/88.3), PS x1.29 (228/177.0), G36 bott x9.05 (5/0.6), M14ALCS x19.56 (3/0.2), FF3 x17.78 (4/0.2), SR-25 20" x15.65 (3/0.2)
     containers changed map-wide in 1.x (277 items; 5.0 seen / 4.1 predicted): ComTac II x0.1 (33/338.1), TGlasses x0.22 (85/388.8), PRS x0.3 (109/359.0), PS x0.32 (113/349.1), Code x5.84 (713/122.1), LPS x0.27 (50/186.5), Bank Robber x0.3 (66/218.8), FMJ x0.37 (112/300.8), SP8 x0.29 (57/193.6), PP x0.4 (139/350.2), T x0.34 (80/238.8), FMJ43 x0.39 (119/304.9)
     taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (23.7), IFAK (19.2)
-sandbox_high: 5.0 540 raids vs 4.1 13656; 1289/1413 spots matched (scale x1.48); chance from 4.1 1287, kept 5.0's 2 (0 changed kind); 13176 item entries added back (5 spots capped), 2 spots added back; containers 25 types, 1141 items added back, 651 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 2 container types
-    Bitcoin: 0.044 -> 0.041 a raid (loose)
-    Grizzly: 0.032 -> 0.027 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.97 (88339/91041.5), Household materials 10-30k x0.97 (37533/38868.6), Food 10-30k x1.0 (14087/14024.0), Tools 30-100k x1.38* (12867/9305.8), Drinks 30-100k x2.32* (9932/4276.7), Others 30-100k x1.09 (2973/2739.6), Food 30-100k x1.57* (3723/2372.9), Injury treatment 10-30k x1.49* (2185/1467.2), Functional mods 10-30k x1.09 (1430/1308.4), Building materials 30-100k x1.02 (566/556.1)
-    changed map-wide in 1.x (21 items; 5.0 seen / 4.1 predicted): Majaica x1.35 (1127/835.8), Powerbank x1.33 (1078/810.3), PP x1.32 (787/595.5), PS x1.28 (794/621.1), H2O2 x1.38 (425/308.1), Paracord x1.37 (334/244.7), RBattery x1.33 (356/267.9), Sugar x1.32 (347/262.0), GPX x1.58 (140/88.5), CMS x1.51 (139/92.1), Shus x0.85 (503/589.2), BeardOil x1.81 (61/33.8), Morphine x1.42 (137/96.2), Manual x1.25 (289/230.4)
-    containers changed map-wide in 1.x (529 items; 5.0 seen / 4.1 predicted): ComTac II x0.13 (88/674.2), TGlasses x0.2 (161/791.3), PS x0.29 (215/739.9), PRS x0.29 (210/724.2), PP x0.34 (246/732.3), T x0.27 (129/478.2), PS x0.29 (143/485.1), FMJ x0.34 (206/614.7), SP7 x0.31 (151/482.6), FMJ x0.36 (219/608.5), FMJ x0.29 (118/409.3), PP-19-01 x0.31 (135/432.6)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (86.3), IFAK (79.9)
-shoreline: 5.0 472 raids vs 4.1 13552; 2442/2589 spots matched (scale x1.977); chance from 4.1 2316, kept 5.0's 126 (1 changed kind); 107659 item entries added back (75 spots capped), 50 spots added back; containers 22 types, 415 items added back, 552 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 0 container types
-    LEDX: 0.255 -> 0.299 a raid (loose)
-    9x19 M882: 0.002 -> 0.004 a raid (loose)
-    5.56 M856: 0.009 -> 0.009 a raid (loose)
-    Graphics card: 0.227 -> 0.189 a raid (loose)
-    Bitcoin: 0.352 -> 0.378 a raid (loose)
-    Defibrillator: 0.169 -> 0.163 a raid (loose)
-    TerraGroup Labs keycard: 0.021 -> 0.018 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Tools 30-100k x1.15* (54719/47376.7), Functional mods 10-30k x0.82* (19444/23651.1), Building materials 30-100k x0.9 (16923/18764.8), Ammo packs 10-30k x0.94 (14640/15557.8), Functional mods 30-100k x0.88 (7518/8498.8), Ammo packs <10k x0.72* (5802/8036.8), Food 30-100k x1.31* (8604/6566.6), Gear mods 10-30k x0.89 (4875/5452.0), Electronics 30-100k x1.2* (5665/4718.5), Household materials 30-100k x1.14 (4540/3998.2)
-    changed map-wide in 1.x (54 items; 5.0 seen / 4.1 predicted): Grizzly 40 x0.01 (2/144.2), PS x0.01 (1/142.9), FTX x0.01 (1/138.1), PP x0.01 (1/101.0), SP x0.02 (1/46.0), SS197SR x0.03 (1/40.0), FMJ x0.03 (1/33.0), FMJ x0.05 (2/37.0), RAM x0.28 (57/202.5), PRS x0.04 (1/24.0), FMJ x0.04 (1/24.0), Master x0.74 (1508/2043.6), KEK x1.27 (1855/1464.4), HAMR x0.37 (25/66.7)
-    containers changed map-wide in 1.x (570 items; 5.0 seen / 4.1 predicted): Soap x0.3 (2237/7386.9), ComTac II x0.22 (238/1075.9), TGlasses x0.28 (349/1227.8), Green x0.17 (63/372.9), PP-19-01 x0.31 (215/699.9), PRS x0.29 (182/617.2), PS x0.33 (209/629.0), PP x0.33 (208/623.7), SP7 x0.29 (122/416.6), T x0.3 (128/429.1), PS x0.3 (124/418.7), Glock 17 x0.34 (167/498.4)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): Adrenaline (722.0), IFAK (458.0), SJ6 (77.5), Propital (75.9), Zagustin (75.2), Perfotoran (73.0), Ded Moroz (70.9), Grizzly (45.2), Ornament (41.5), BZhT (33.0), Ornament (11.1), Fuel (6.4)
-tarkovstreets: 5.0 505 raids vs 4.1 13538; 7678/8230 spots matched (scale x2.803); chance from 4.1 7372, kept 5.0's 306 (7 changed kind); 130501 item entries added back (172 spots capped), 50 spots added back; containers 25 types, 818 items added back, 1004 kept 5.0's; loose ammo spots split 1 (left 0); empty share back to 4.1's in 4 container types
-    LEDX: 0.301 -> 0.289 a raid (loose)
-    9x19 M882: 0.019 -> 0.018 a raid (loose)
-    5.56 M856: 0.109 -> 0.106 a raid (loose)
-    Graphics card: 0.533 -> 0.47 a raid (loose)
-    Bitcoin: 2.731 -> 2.716 a raid (loose)
-    Defibrillator: 0.056 -> 0.049 a raid (loose)
-    Grizzly: 0.281 -> 0.265 a raid (loose)
-    TerraGroup Labs keycard: 0.116 -> 0.108 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.91 (318196/350962.5), Ammo packs 30-100k x1.13 (35077/31005.7), Ammo packs <10k x0.69* (18467/26704.6), Household materials 10-30k x1.01 (26455/26188.0), Food 30-100k x1.31* (21818/16628.4), Building materials 30-100k x1.15 (18815/16400.3), Tools 30-100k x1.48* (18885/12742.3), Food 10-30k x1.04 (12821/12291.0), Valuables >100k x1.63* (17538/10778.5), Functional mods 10-30k x0.82* (8019/9814.4)
-    changed map-wide in 1.x (73 items; 5.0 seen / 4.1 predicted): R37.X x0.01 (6/466.0), PP x0.0 (1/246.6), UCW x0.0 (1/241.5), BP x0.0 (1/230.7), PstM x0.0 (1/227.4), Whisper x0.0 (1/221.5), Ultra Nosler x0.01 (2/252.5), PS x0.01 (3/247.8), QuakeMaker x0.01 (2/239.3), DualSabot x0.01 (2/235.3), M62 x0.01 (2/234.9), Shrap-25 x0.01 (2/233.7), FMJ x0.01 (2/231.7), PBM x0.01 (2/231.6)
-    containers changed map-wide in 1.x (816 items; 5.0 seen / 4.1 predicted): ComTac II x0.07 (132/1862.8), TGlasses x0.16 (348/2114.3), PS x0.15 (228/1515.2), PRS x0.16 (248/1517.8), PP x0.2 (296/1514.8), SP7 x0.18 (181/1017.0), T x0.18 (187/1016.1), PS x0.18 (181/1008.8), Soap x0.56 (4126/7305.4), PBM x0.16 (111/711.1), SP8 x0.18 (146/808.8), T-45M1 x0.16 (115/707.9)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): Adrenaline (657.6), CALOK-B (584.0), IFAK (556.2), Ded Moroz (446.0), Zagustin (240.3), Propital (238.9), SJ6 (237.2), Meldonin (235.0), Trimadol (232.2), Perfotoran (226.0), Surv12 (76.6), Ornament (36.8)
-woods: 5.0 490 raids vs 4.1 13535; 1488/1622 spots matched (scale x1.8); chance from 4.1 1458, kept 5.0's 30 (8 changed kind); 63301 item entries added back (63 spots capped), 14 spots added back; containers 23 types, 930 items added back, 548 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 6 container types
-    LEDX: 0.099 -> 0.098 a raid (loose)
-    Graphics card: 0.0 -> 0.003 a raid (loose)
-    Bitcoin: 0.607 -> 0.66 a raid (loose)
-    Grizzly: 0.32 -> 0.322 a raid (loose)
+sandbox_high: 5.0 561 raids vs 4.1 13656; 1289/1413 spots matched (scale x1.482); chance from 4.1 1287, kept 5.0's 2 (0 changed kind); 12948 item entries added back (5 spots capped), 2 spots added back; containers 25 types, 1098 items added back, 670 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 2 container types
+    Bitcoin: 0.046 -> 0.041 a raid (loose)
+    Grizzly: 0.033 -> 0.026 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.97 (91763/94692.3), Household materials 10-30k x0.97 (39030/40427.3), Food 10-30k x1.0 (14614/14586.4), Tools 30-100k x1.38* (13371/9678.9), Drinks 30-100k x2.32* (10315/4448.2), Others 30-100k x1.09 (3102/2849.5), Food 30-100k x1.57* (3874/2468.1), Injury treatment 10-30k x1.49* (2274/1526.0), Functional mods 10-30k x1.09 (1483/1360.8), Building materials 30-100k x1.0 (581/578.4)
+    changed map-wide in 1.x (21 items; 5.0 seen / 4.1 predicted): Majaica x1.35 (1172/868.3), Powerbank x1.33 (1117/841.8), PP x1.32 (815/618.6), PS x1.28 (828/645.2), H2O2 x1.38 (442/320.2), Paracord x1.38 (352/254.2), RBattery x1.33 (371/278.4), Sugar x1.32 (359/272.3), GPX x1.57 (144/91.9), Shus x0.85 (520/612.2), CMS x1.48 (142/95.7), BeardOil x1.8 (63/35.1), Manual x1.25 (299/239.4), Morphine x1.38 (138/99.9)
+    containers changed map-wide in 1.x (544 items; 5.0 seen / 4.1 predicted): ComTac II x0.13 (91/700.3), TGlasses x0.2 (167/822.1), PS x0.28 (217/768.5), PRS x0.29 (219/752.3), PP x0.33 (252/760.6), T x0.27 (135/496.7), PS x0.29 (147/503.9), FMJ x0.34 (215/638.7), FMJ x0.28 (120/425.3), SP7 x0.31 (157/501.3), FMJ x0.37 (231/632.3), PP-19-01 x0.31 (140/449.3)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): CALOK-B (89.7), IFAK (83.1)
+shoreline: 5.0 508 raids vs 4.1 13552; 2445/2592 spots matched (scale x1.975); chance from 4.1 2319, kept 5.0's 126 (1 changed kind); 105024 item entries added back (95 spots capped), 49 spots added back; containers 22 types, 399 items added back, 596 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 0 container types
+    LEDX: 0.255 -> 0.297 a raid (loose)
+    9x19 M882: 0.004 -> 0.006 a raid (loose)
+    5.56 M856: 0.011 -> 0.011 a raid (loose)
+    Graphics card: 0.218 -> 0.185 a raid (loose)
+    Bitcoin: 0.355 -> 0.374 a raid (loose)
+    Defibrillator: 0.166 -> 0.161 a raid (loose)
     TerraGroup Labs keycard: 0.02 -> 0.018 a raid (loose)
-    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 30-100k x1.0 (35247/35334.8), Ammo packs <10k x0.75* (19308/25841.7), Tools 30-100k x1.24* (23997/19307.8), Ammo packs 10-30k x0.99 (18527/18644.5), Food 30-100k x1.3* (15850/12216.8), Functional mods 10-30k x0.98 (8075/8275.4), Functional mods 30-100k x0.85* (6403/7537.0), Gear mods 10-30k x0.96 (3933/4093.9), Valuables >100k x1.1 (4349/3956.5), Food 10-30k x0.81* (2096/2580.4)
-    changed map-wide in 1.x (26 items; 5.0 seen / 4.1 predicted): Mines x0.19 (58/307.0), SFormance x0.31 (77/249.3), Master x0.59 (541/922.0), L&F scdr. x0.61 (598/979.7), XPS3-2 x0.09 (3/33.1), BT x2.36 (576/244.5), M855 x2.05 (534/260.2), ADO P4 x0.35 (28/79.7), Toolset x0.66 (314/472.9), Ryzhy x0.41 (33/81.0), 7mm x0.31 (11/36.0), HAMR x0.43 (29/68.1), Reshala x0.46 (35/76.2), Den x0.46 (34/73.5)
-    containers changed map-wide in 1.x (675 items; 5.0 seen / 4.1 predicted): TP-200 x5.16 (2003/387.8), PS x0.34 (273/807.9), TGlasses x0.35 (275/781.9), Soap x0.6 (1953/3259.5), PP-19-01 x0.35 (259/747.2), PP x0.37 (297/805.3), ComTac II x0.36 (270/745.1), PRS x0.38 (304/806.2), Green x0.27 (115/432.1), G36 bott x4.95 (1112/224.7), T x0.38 (207/545.6), PP-9 Klin x0.44 (330/747.4)
-    taken out by BSG (4.1 expects them, 5.0 never saw them): SOST (516.0), IFAK (314.5), Data (180.4), M855A1 (85.7), Ded Moroz (78.2), M856A1 (77.1), SSA AP (75.3), M995 (70.6), Ornament (33.5), Fuel (12.2), Ornament (6.6)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Tools 30-100k x1.16* (59087/50935.0), Functional mods 10-30k x0.82* (20922/25427.5), Building materials 30-100k x0.91 (18269/20174.1), Ammo packs 10-30k x0.94 (15754/16726.3), Functional mods 30-100k x0.88 (8085/9144.7), Ammo packs <10k x0.72* (6179/8640.5), Food 30-100k x1.31* (9282/7059.7), Gear mods 10-30k x0.89 (5214/5861.4), Electronics 30-100k x1.2* (6085/5072.9), Household materials 30-100k x1.14 (4896/4298.5)
+    changed map-wide in 1.x (54 items; 5.0 seen / 4.1 predicted): Grizzly 40 x0.01 (2/154.9), PS x0.01 (1/154.6), FTX x0.01 (1/151.6), PP x0.01 (1/108.0), SP x0.02 (1/48.0), SS197SR x0.02 (1/41.0), FMJ x0.03 (1/34.0), RAM x0.28 (61/216.9), FMJ x0.05 (2/38.0), PRS x0.04 (1/27.0), FMJ x0.04 (1/25.0), Master x0.73 (1623/2210.7), KEK x1.26 (1991/1584.1), Wrench x0.81 (1326/1628.1)
+    containers changed map-wide in 1.x (598 items; 5.0 seen / 4.1 predicted): Soap x0.3 (2406/7937.5), ComTac II x0.22 (254/1158.4), TGlasses x0.29 (379/1322.0), Green x0.16 (66/401.1), PP-19-01 x0.31 (236/752.8), PRS x0.3 (197/664.2), PS x0.33 (224/676.9), PP x0.33 (222/671.2), T x0.29 (134/461.8), PS x0.29 (131/450.7), Glock 17 x0.33 (176/535.8), SP7 x0.3 (135/448.3)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): Adrenaline (777.3), IFAK (493.8), SJ6 (83.5), Propital (81.6), Zagustin (80.9), Perfotoran (78.6), Ded Moroz (75.5), Grizzly (48.5), Ornament (44.3), Ornament (12.0), Fuel (6.8), Ornament (6.6)
+tarkovstreets: 5.0 536 raids vs 4.1 13538; 7679/8231 spots matched (scale x2.8); chance from 4.1 7373, kept 5.0's 306 (10 changed kind); 126267 item entries added back (185 spots capped), 48 spots added back; containers 25 types, 778 items added back, 1047 kept 5.0's; loose ammo spots split 1 (left 0); empty share back to 4.1's in 4 container types
+    LEDX: 0.307 -> 0.294 a raid (loose)
+    9x19 M882: 0.018 -> 0.017 a raid (loose)
+    5.56 M856: 0.119 -> 0.115 a raid (loose)
+    Graphics card: 0.531 -> 0.473 a raid (loose)
+    Bitcoin: 2.752 -> 2.704 a raid (loose)
+    Defibrillator: 0.056 -> 0.049 a raid (loose)
+    Grizzly: 0.294 -> 0.332 a raid (loose)
+    TerraGroup Labs keycard: 0.117 -> 0.109 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 10-30k x0.91 (337799/372213.4), Ammo packs 30-100k x1.13 (37173/32884.0), Ammo packs <10k x0.69* (19603/28321.5), Household materials 10-30k x1.01 (28127/27773.7), Food 30-100k x1.31* (23149/17635.2), Building materials 30-100k x1.15* (20025/17393.3), Tools 30-100k x1.49* (20095/13513.9), Food 10-30k x1.04 (13610/13035.2), Valuables >100k x1.62* (18520/11431.1), Functional mods 10-30k x0.82* (8511/10408.7)
+    changed map-wide in 1.x (80 items; 5.0 seen / 4.1 predicted): R37.X x0.01 (6/491.8), PP x0.0 (1/265.7), UCW x0.0 (1/258.0), BP x0.0 (1/241.9), PstM x0.0 (1/240.7), Whisper x0.0 (1/231.9), Ultra Nosler x0.01 (2/266.0), PS x0.01 (3/261.7), DualSabot x0.01 (2/252.6), QuakeMaker x0.01 (2/251.2), Shrap-25 x0.01 (2/248.8), FMJ x0.01 (2/247.5), M62 x0.01 (2/246.8), FMJ SX x0.01 (3/245.6)
+    containers changed map-wide in 1.x (819 items; 5.0 seen / 4.1 predicted): ComTac II x0.07 (141/1977.7), TGlasses x0.16 (365/2244.8), PS x0.16 (250/1608.2), PRS x0.17 (269/1611.0), PP x0.19 (308/1607.8), SP7 x0.18 (195/1079.4), PS x0.18 (195/1070.7), T x0.19 (208/1078.5), PBM x0.16 (120/754.8), SP8 x0.18 (156/858.5), T-45M1 x0.16 (119/751.4), PP-19-01 x0.22 (235/1070.7)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): Adrenaline (701.4), CALOK-B (623.2), IFAK (593.3), Ded Moroz (468.5), Zagustin (255.1), Propital (253.8), SJ6 (252.1), Meldonin (249.6), Trimadol (247.0), Perfotoran (240.2), Surv12 (81.4), Ornament (38.8)
+woods: 5.0 516 raids vs 4.1 13535; 1488/1622 spots matched (scale x1.797); chance from 4.1 1456, kept 5.0's 32 (10 changed kind); 60763 item entries added back (65 spots capped), 14 spots added back; containers 23 types, 893 items added back, 588 kept 5.0's; loose ammo spots split 0 (left 0); empty share back to 4.1's in 6 container types
+    LEDX: 0.098 -> 0.097 a raid (loose)
+    Graphics card: 0.0 -> 0.003 a raid (loose)
+    Bitcoin: 0.615 -> 0.661 a raid (loose)
+    Grizzly: 0.321 -> 0.324 a raid (loose)
+    TerraGroup Labs keycard: 0.019 -> 0.009 a raid (loose)
+    spot chances by kind (5.0 seen / 4.1 predicted; * = applied): Ammo packs 30-100k x1.0 (37083/37152.3), Ammo packs <10k x0.75* (20327/27170.9), Tools 30-100k x1.25* (25308/20300.9), Ammo packs 10-30k x1.0 (19519/19603.5), Food 30-100k x1.3* (16688/12845.2), Functional mods 10-30k x0.98 (8529/8701.0), Functional mods 30-100k x0.85* (6748/7925.4), Gear mods 10-30k x0.96 (4123/4304.5), Valuables >100k x1.09 (4550/4160.0), Food 10-30k x0.81* (2210/2713.1)
+    changed map-wide in 1.x (28 items; 5.0 seen / 4.1 predicted): Mines x0.18 (58/323.0), SFormance x0.32 (85/262.1), Master x0.58 (568/971.4), L&F scdr. x0.6 (623/1031.9), XPS3-2 x0.09 (3/35.0), BT x2.37 (610/257.9), M855 x2.03 (554/273.5), ADO P4 x0.34 (29/84.1), Toolset x0.65 (325/499.8), Ryzhy x0.39 (33/85.3), 7mm x0.27 (11/41.0), Reshala x0.44 (35/80.0), Den x0.44 (34/77.3), BEAR x0.45 (37/81.4)
+    containers changed map-wide in 1.x (682 items; 5.0 seen / 4.1 predicted): TP-200 x5.11 (2093/409.9), PS x0.34 (289/850.1), PP-19-01 x0.34 (271/786.8), TGlasses x0.35 (292/824.2), Soap x0.6 (2070/3432.0), PP x0.37 (314/847.4), ComTac II x0.36 (282/785.5), PRS x0.38 (326/848.3), Green x0.27 (122/454.9), G36 bott x4.89 (1159/236.8), Desert Eagle L6 x0.28 (95/334.5), Glock 17 x0.37 (197/536.3)
+    taken out by BSG (4.1 expects them, 5.0 never saw them): SOST (542.5), IFAK (331.2), Data (189.8), M855A1 (90.2), Ded Moroz (82.4), M856A1 (81.0), SSA AP (79.2), M995 (74.3), Ornament (35.4), Fuel (12.9), Ornament (7.0), PB supp. (6.3)
 
 Calibration, all maps (lambda: how often 5.0's raids should have seen it; seen far below predicted: 4.1's rare tail mostly isn't in 1.x):
   spots:
-    lambda 0-0.25: n=244, predicted 0.130, seen 0.340
-    lambda 0.25-0.5: n=308, predicted 0.299, seen 0.487
-    lambda 0.5-1: n=379, predicted 0.499, seen 0.665
-    lambda 1-2: n=633, predicted 0.765, seen 0.932
-    lambda 2-3: n=632, predicted 0.916, seen 0.948
-    lambda 3-6: n=2144, predicted 0.984, seen 0.962
-    lambda 6-+: n=20279, predicted 1.000, seen 0.984
+    lambda 0-0.25: n=232, predicted 0.132, seen 0.336
+    lambda 0.25-0.5: n=298, predicted 0.302, seen 0.503
+    lambda 0.5-1: n=387, predicted 0.507, seen 0.651
+    lambda 1-2: n=593, predicted 0.771, seen 0.933
+    lambda 2-3: n=581, predicted 0.917, seen 0.952
+    lambda 3-6: n=2024, predicted 0.984, seen 0.961
+    lambda 6-+: n=20509, predicted 1.000, seen 0.983
   items:
-    lambda 0-0.25: n=622287, predicted 0.136, seen 0.167
-    lambda 0.25-0.5: n=511137, predicted 0.300, seen 0.268
-    lambda 0.5-1: n=342833, predicted 0.493, seen 0.406
-    lambda 1-2: n=221101, predicted 0.753, seen 0.695
-    lambda 2-3: n=142146, predicted 0.914, seen 0.892
-    lambda 3-6: n=192314, predicted 0.977, seen 0.957
-    lambda 6-+: n=58805, predicted 0.999, seen 0.976
+    lambda 0-0.25: n=569901, predicted 0.137, seen 0.171
+    lambda 0.25-0.5: n=524309, predicted 0.301, seen 0.272
+    lambda 0.5-1: n=360613, predicted 0.495, seen 0.405
+    lambda 1-2: n=225770, predicted 0.752, seen 0.690
+    lambda 2-3: n=134100, predicted 0.913, seen 0.888
+    lambda 3-6: n=208375, predicted 0.978, seen 0.959
+    lambda 6-+: n=67591, predicted 0.999, seen 0.977
 Value bias (5.0 sightings over what 4.1's shares predict, by flea price; 1.0 = none):
-            0-    10000: 0.96  (691,484 seen, 720,305 predicted)
-       10,000-    50000: 1.02  (1,332,507 seen, 1,304,649 predicted)
-       50,000-   200000: 1.01  (435,095 seen, 432,736 predicted)
-      200,000-  1000000: 1.02  (24,747 seen, 24,234 predicted)
-    1,000,000-        +: 0.71  (4,766 seen, 6,676 predicted)
+            0-    10000: 0.96  (733,692 seen, 764,107 predicted)
+       10,000-    50000: 1.02  (1,412,859 seen, 1,383,386 predicted)
+       50,000-   200000: 1.01  (462,264 seen, 459,834 predicted)
+      200,000-  1000000: 1.02  (26,274 seen, 25,762 predicted)
+    1,000,000-        +: 0.72  (5,075 seen, 7,075 predicted)

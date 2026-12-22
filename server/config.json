@@ -4,6 +4,5 @@
   "fixEmptyPadlockedCrates": true,
   "fixEmptyWeaponBoxes": true,
   "fixEmptyContainers": true,
-  "checkSptData": true,
   "maps": {}
 }

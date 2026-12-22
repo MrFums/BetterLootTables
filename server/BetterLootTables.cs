@@ -54,8 +54,6 @@ public class BetterLootTables(
         public bool fixEmptyPadlockedCrates { get; set; } = true;
         // containers that roll empty far more often than in 4.1 (supply crates, safes, drawers...): 4.1's empty share
         public bool fixEmptyContainers { get; set; } = true;
-        // a map whose SPT loot files aren't the ones BetterLootTables was built from keeps SPT's own loot
-        public bool checkSptData { get; set; } = true;
         // the long and the green square weapon boxes are never empty either
         public bool fixEmptyWeaponBoxes { get; set; } = true;
         // test aid: generates one map's raid loot (selfTestRuns times) at start, as a raid's start does, and logs how long it took
@@ -109,7 +107,7 @@ public class BetterLootTables(
         }
 
         var applied = new List<string>();
-        var stale = new List<string>();
+        var newer = new List<string>();
         var empty = new Dictionary<string, Dictionary<string, double>>();
         if (_cfg.fixEmptyContainers)
         {
@@ -137,12 +135,6 @@ public class BetterLootTables(
                 continue;
             }
 
-            if (_cfg.checkSptData && !SameSptData(map))
-            {
-                stale.Add(map);
-                continue;
-            }
-
             var did = false;
             var loose = SysPath.Combine(_db, map, "loose.lb.json");
             if (_cfg.looseLoot && location.LooseLoot is { } oldLoose && File.Exists(loose))
@@ -162,15 +154,19 @@ public class BetterLootTables(
             if (did)
             {
                 applied.Add(map);
+                if (!SameSptData(map))
+                {
+                    newer.Add(map);
+                }
             }
         }
 
         logger.Success($"[BetterLootTables] 5.0 loot sharpened with 4.1's on {applied.Count} map(s): {string.Join(", ", applied)}");
-        if (stale.Count > 0)
+        if (newer.Count > 0)
         {
-            logger.Warning($"[BetterLootTables] SPT's loot data has changed since this BetterLootTables was built (an SPT update?): " +
-                           $"{string.Join(", ", stale)} keep SPT's own loot. Update BetterLootTables, or set \"checkSptData\": false in its config.json to use it anyway.");
+            logger.Info($"[BetterLootTables] SPT's own loot data has been updated since this version, BetterLootTables's is still used: {string.Join(", ", newer)}");
         }
+
         FixEmptyCrates();
         if (_cfg.selfTestOnStart)
         {
@@ -242,7 +238,7 @@ public class BetterLootTables(
     private bool Known(MongoId tpl) => templateTable.Items.ContainsKey(tpl);
 
     // db/<map>/source.json against SPT's own files: size, and sha256 of the first and last 64 KiB (as
-    // tools/build_blend.py's fingerprint). A few small reads, nothing parsed. A map that can't be checked counts as changed.
+    // tools/build_blend.py's fingerprint). A few small reads, nothing parsed. Only for the log line: the mod's loot is used either way.
     private bool SameSptData(string map)
     {
         try
