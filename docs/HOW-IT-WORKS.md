@@ -58,6 +58,14 @@ Whole map, as one spot's few 5.0 raids can't show a ×1.5 change but a whole map
 - **Copies of one spot** (same name) whose item mixes 4.1 shows to be one mix get one pooled list, so copies match.
   The odd ones out are grouped among themselves.
 - An item taken out on one map is blocked on another only if 5.0 doesn't drop it loose there either.
+- **Near-complete sets** are filled in: among the spots of one name, each kind of item has a table (everything of
+  that kind those spots drop). A spot holding 80% or more of it, by count and by share, gets the rest at the table's
+  share, scaled to the spot's own share of the kind, where 4.1's and 5.0's sightings of the spot together would
+  have seen the item fewer than 3 times. Seen so often that it would have, the spot keeps its list.
+- **Copies are tested one by one too**: a copy whose mix differs from the others' (chi-square per copy, p under
+  0.001 shared over the copies, on 4.1's counts and on 5.0's) is set aside, even when the group as a whole passes.
+- **5.0 has the last word at every spot**: an item 5.0 should have seen 6 times there and never did is taken out,
+  and so are the likeliest unseen ones while a list has more items 5.0 never saw than chance explains.
 
 So the totals follow 1.x, and rare items 5.0's raids missed come back at 1.x's level. Loot value a raid ends up
 within −0% to +2% of 5.0's on every map from the blend alone (SPT 5.0 BE ec4e26d's data); the empty container fix
@@ -65,6 +73,10 @@ adds 0–4% to container loot where containers came out empty too often, so 0% t
 
 Containers, per container type both versions have: each item gets 4.1's share, unless 5.0 differs beyond chance
 and ×0.87–×1.15. Items only 5.0 has are kept. Items only 4.1 has come back under the same rules as loose loot.
+A container type's share of each kind of item (handbook sub-category) is 5.0's wherever 5.0 saw that kind 30
+times or more in it; 4.1 still sets the mix within the kind. An item changed in containers on every map, too little
+to show on any one, is scaled by its all-maps ratio (4.1 expecting 30+ sightings) on each map whose own sightings
+agree with it (Physical Bitcoin, -17%).
 Items proven gone from a container on live 1.x never come back there (`LIVE_REMOVED` in `tools/build_blend.py`):
 LEDX and Portable defibrillator in Medcases and Medbags, from 20 live PvE Shoreline raids with none in 839 of them.
 

@@ -706,12 +706,13 @@ def chi_parts(rows):
     return parts, (sum(parts) - df) / math.sqrt(2 * df)
 
 
-def one_mix(ctx, keys, rows):
+def one_mix(ctx, keys, rows, rows5=None):
     """The most spots of a name that look drawn from one mix: the spot straying furthest is set aside, one at a time,
     until the rest pass, item by item and kind by kind (handbook sub-category). The kind test has few cells, so it
     catches a thinly seen spot of another sort: Streets' marked-room "Loot 135_new_extra_rare" spot drops only
     keycards, its 11 namesakes LEDX, knives and bitcoin too, each seen only about 100 times in 4.1. [] if under 2."""
     keys, rows = list(keys), list(rows)
+    rows5 = list(rows5) if rows5 is not None else None
     while len(keys) >= 2:
         kinds = []
         for r in rows:
@@ -722,11 +723,191 @@ def one_mix(ctx, keys, rows):
         kparts, kz = chi_parts(kinds)
         parts, z = chi_parts(rows)
         if z <= Z and kz <= Z:
-            return keys
+            # the whole-group test spreads one odd copy over every copy's cells (Interchange's 46 jeverly_all: z 2.1
+            # in all, yet the one seen 324 times without a cat figurine or gold chain is z 32 against the rest), so
+            # each copy is also tested against the others, on 4.1's counts and on 5.0's (BSG may change one copy)
+            odd = odd_one(rows)
+            if odd is None and rows5 is not None:
+                odd = odd_one(rows5)
+            if odd is None:
+                return keys
+            del keys[odd], rows[odd]
+            if rows5 is not None:
+                del rows5[odd]
+            continue
         use = kparts if kz > Z else parts
         worst = max(range(len(keys)), key=lambda i: use[i] / max(1, sum(rows[i].values()) ** 0.5))
         del keys[worst], rows[worst]
+        if rows5 is not None:
+            del rows5[worst]
     return []
+
+
+def odd_one(rows):
+    """The copy whose mix differs from the other copies' together beyond chance (a chi-square per copy, cells
+    under 5 expected lumped, p under 0.001 shared over the copies), or None."""
+    if len(rows) < 2:
+        return None
+    total = {}
+    for r in rows:
+        for t, c in r.items():
+            total[t] = total.get(t, 0) + c
+    worst, worst_p = None, 0.001 / len(rows)
+    for i, r in enumerate(rows):
+        n = sum(r.values())
+        rest = {t: c - r.get(t, 0) for t, c in total.items()}
+        m = sum(rest.values())
+        if n < 20 or m < 20:
+            continue
+        x, df, lo, le = 0.0, -1, 0.0, 0.0
+        for t, c in rest.items():
+            e = n * c / m
+            if e >= 5:
+                x += (r.get(t, 0) - e) ** 2 / e
+                df += 1
+            else:
+                lo += r.get(t, 0)
+                le += e
+        lo += sum(c for t, c in r.items() if t not in rest or rest[t] == 0)
+        if le >= 5:
+            x += (lo - le) ** 2 / le
+            df += 1
+        if df < 1:
+            continue
+        zz = ((x / df) ** (1 / 3) - (1 - 2 / (9 * df))) / math.sqrt(2 / (9 * df))
+        p = 0.5 * math.erfc(zz / math.sqrt(2))
+        if p < worst_p:
+            worst, worst_p = i, p
+    return worst
+
+
+def fill_sets(ctx, map_id, spots, built, s5, donors, blocked, cover=0.8):
+    """Near-complete sets are filled in. Among the spots of one name (3 or more), each kind of item (handbook
+    sub-category) has a table: every item of that kind those spots drop. A spot holding nearly all of it (COVER of
+    the items, by count and by share) is taken to draw from that table, so the items it lacks are added at the
+    table's share, scaled to the spot's own share of the kind; but only where 4.1's and 5.0's sightings of the spot
+    together would have seen the item fewer than MISSED times (never seeing it then says nothing). A spot seen so
+    often that it would have, keeps its list: that item really isn't there. trim_unseen still has the last word.
+    The user's rule, 2026-12-22: "a spot with all but one poster should have that poster too; all ammo but 2, those
+    2 as well". Returns how many items were added."""
+    names = {}
+    for key in built:
+        if key in spots:
+            names.setdefault(spot_name(s5[built[key][0]]), []).append(key)
+    added = 0
+    for keys in names.values():
+        if len(keys) < 3:
+            continue
+        shares, pool = {}, {}
+        for k in keys:
+            sh = dist_shares(spots[k])
+            shares[k] = sh
+            for t, v in sh.items():
+                kd = ctx.sub.get(t, "?")
+                pool.setdefault(kd, {})
+                pool[kd][t] = pool[kd].get(t, 0.0) + v
+        for k in keys:
+            sh = shares[k]
+            j, _, ent5, ent4, t5, t4 = built[k]
+            n = sum(t5.values()) + sum(t4.values())
+            extra = {}
+            for kd, table in pool.items():
+                if len(table) < 3:
+                    continue
+                have = [t for t in table if t in sh]
+                if not have or len(have) < cover * len(table):
+                    continue
+                total = sum(table.values())
+                if sum(table[t] for t in have) < cover * total:
+                    continue
+                mass = sum(sh[t] for t in have)
+                for t, v in table.items():
+                    if t in sh or t in blocked or t is None:
+                        continue
+                    q = mass * v / total
+                    if n * q < MISSED:
+                        extra[t] = q
+            if not extra:
+                continue
+            weights = dict(sh)
+            weights.update(extra)
+            items, dist, _ = spot_items(ctx, map_id, j, weights, ent5, ent4, t5, donors)
+            if not dist:
+                continue
+            root = spots[k]["root"]
+            if root not in {it["_id"] for it in items}:
+                root = items[0]["_id"]
+            spots[k].update({"root": root, "items": items, "itemDistribution": dist})
+            added += len(extra)
+    return added
+
+
+def dist_shares(spot):
+    """A built spot's shares by item template."""
+    tpl = {str(it.get("composedKey") or it["_id"]): it["_tpl"] for it in spot["items"] if not it.get("parentId")}
+    out, tot = {}, sum(d["relativeProbability"] for d in spot["itemDistribution"]) or 1
+    for d in spot["itemDistribution"]:
+        t = tpl.get(str(d["composedKey"]["key"]))
+        if t is not None:
+            out[t] = out.get(t, 0.0) + d["relativeProbability"] / tot
+    return out
+
+
+def trim_unseen(spot, t5):
+    """The last word goes to 5.0's own sightings of the spot, whatever step put an item there (4.1's share, the
+    copies' pooled list, a thin spot's pull toward the map's mix): an item 5.0 should have seen REMOVED times there
+    and never did is taken out (Reserve's armor repair kit spot: a weapon repair kit at 46%, none in 20 sightings),
+    then, while the list has more items 5.0 never saw than chance explains (beyond Z), the likeliest of them goes.
+    Returns how many items were taken out."""
+    n5 = sum(t5.values())
+    dist = spot["itemDistribution"]
+    if n5 < 20 or len(dist) < 2:
+        return 0
+    tpl = {str(it.get("composedKey") or it["_id"]): it["_tpl"] for it in spot["items"] if not it.get("parentId")}
+    share = {}
+    for d in dist:
+        t = tpl.get(str(d["composedKey"]["key"]))
+        share[t] = share.get(t, 0) + d["relativeProbability"]
+
+    def unseen_z(sh):
+        tot = sum(sh.values())
+        q = [x / tot for x in sh.values()]
+        ex = sum((1 - v) ** n5 for v in q)
+        var = sum((1 - v) ** n5 * (1 - (1 - v) ** n5) for v in q)
+        miss = sum(1 for t in sh if not t5.get(t))
+        return (miss - ex) / math.sqrt(var) if var > 0 else 0.0
+
+    drop = set()
+    tot = sum(share.values())
+    for t, x in share.items():
+        if t is not None and not t5.get(t) and n5 * x / tot >= REMOVED:
+            drop.add(t)
+    live = {t: x for t, x in share.items() if t not in drop}
+    while len(live) > 1 and unseen_z(live) > Z:
+        cand = [t for t in live if t is not None and not t5.get(t)]
+        if not cand:
+            break
+        worst = max(cand, key=lambda t: live[t])
+        drop.add(worst)
+        del live[worst]
+    if not drop or not live:
+        return 0
+    keep = [d for d in dist if tpl.get(str(d["composedKey"]["key"])) not in drop]
+    keys = {str(d["composedKey"]["key"]) for d in keep}
+    # an item tree goes with its root's key; children follow their root
+    roots = {it["_id"] for it in spot["items"] if not it.get("parentId") and str(it.get("composedKey") or it["_id"]) in keys}
+    ids, grew = set(roots), True
+    while grew:
+        grew = False
+        for it in spot["items"]:
+            if it["_id"] not in ids and it.get("parentId") in ids:
+                ids.add(it["_id"])
+                grew = True
+    items = [it for it in spot["items"] if it["_id"] in ids]
+    spot["items"], spot["itemDistribution"] = items, keep
+    if spot["root"] not in ids:
+        spot["root"] = items[0]["_id"]
+    return len(drop)
 
 
 def equal_mixes(ctx, map_id, spots, built, s5, donors, mix, conc, shared):
@@ -747,7 +928,7 @@ def equal_mixes(ctx, map_id, spots, built, s5, donors, mix, conc, shared):
         keys = [k for k in keys if sum(rows[k].values())]
         left = list(keys)
         while len(left) >= 2:
-            group = one_mix(ctx, left, [rows[k] for k in left])
+            group = one_mix(ctx, left, [rows[k] for k in left], [built[k][4] for k in left])
             if len(group) < 2:
                 break
             left = [k for k in left if k not in group]
@@ -885,6 +1066,8 @@ def blend_loose(ctx, map_id, l4, l5, pre, blocked, missed_spots):
         pooled_new += 1
 
     mixes = equal_mixes(ctx, map_id, spots, built, s5, donors, mix, conc, shared)
+    filled = fill_sets(ctx, map_id, spots, built, s5, donors, blocked)
+    trimmed = sum(trim_unseen(spots[k], built[k][4]) for k in built if k in spots)
 
     # spots only 4.1 has, in an area that wasn't reworked (a matched spot within NEAR_SPOT), that 5.0's few raids
     # would hardly ever have seen; and all of an area's together too (10 m squares): 5.0 seeing none of them where
@@ -936,7 +1119,7 @@ def blend_loose(ctx, map_id, l4, l5, pre, blocked, missed_spots):
                 "spotsAddBackCapped": capped, "spotsAddedBack": len(added_spots), "newSpotsPooled": pooled_new,
                 "sharedTables": sorted(ctx.names.get(g, g) for g in shared),
                 "spotsEqualised": parity,
-                "mixesEqualised": mixes,
+                "mixesEqualised": mixes, "setsFilled": filled, "trimmedUnseen": trimmed,
                 "twinNames": {k: round(v, 2) for k, v in sorted(twins.items(), key=lambda x: -abs(math.log(x[1])))},
                 "itemFactors": [[ctx.name(t), s, e, r] for t, s, e, r in pre["factorRows"]],
                 "spotKinds": [[n, s, e, r, used] for n, s, e, r, used in pre["kindRows"]]})
@@ -1395,7 +1578,7 @@ def expand_static(compact, st5):
     return compact
 
 
-def static_factors(ctx, st4, st5):
+def static_factors(ctx, st4, st5, raw=False):
     """Containers, the whole map at once, like item_factors: each item's sightings over all container types both
     versions have, against what 4.1's shares predict for each type's 5.0 count. A container type's pool is big, so a
     x1.5 change can be far beyond chance yet inside SHARE_BAND; this keeps it. An item taken out of one container
@@ -1417,15 +1600,62 @@ def static_factors(ctx, st4, st5):
                 continue
             exp[tpl] = exp.get(tpl, 0.0) + c5 * c / c4
             seen[tpl] = seen.get(tpl, 0) + t5.get(tpl, 0)
-    return group_factors(ctx, seen, exp)
+    return (seen, exp) if raw else group_factors(ctx, seen, exp)
 
 
-def blend_static(ctx, st4, st5, blocked):
+def all_maps_static_factors(ctx, pairs):
+    """static_factors over every map's containers together: a change BSG made to an item in containers everywhere
+    can be too small to show on any one map, yet plain over all of them (Physical Bitcoin: 350 seen in 5.0's
+    containers over 13 maps, 4.1's shares 424, +21% a raid; no map alone beyond chance). Used on a map for an item
+    that map's own test leaves alone. pairs: [(st4, st5)]. Returns {tpl: factor}."""
+    seen, exp = {}, {}
+    for st4, st5 in pairs:
+        s, e = static_factors(ctx, st4, st5, raw=True)
+        for t, x in s.items():
+            seen[t] = seen.get(t, 0) + x
+        for t, x in e.items():
+            exp[t] = exp.get(t, 0.0) + x
+    # items on their own only: a group's ratio over all maps (armour, helmets) doesn't hold map by map
+    factors, rows = group_factors(ctx, seen, exp)
+    alone = {r[0] for r in rows}
+    return {t: f for t, f in factors.items() if t in alone and exp.get(t, 0) >= 30}
+
+
+def kind_totals(ctx, weights, t5, least=30):
+    """A container type's share of each kind of item (handbook sub-category) is 5.0's wherever 5.0 saw that kind
+    `least` times or more in it; 4.1 still sets the mix within the kind and brings back its rare items. Each item's
+    own test lets through moves inside x0.87-x1.15, and hundreds of barter items each a little up took armour and
+    helmets in Woods' PMC bodies (2,254 items, 76,228 sightings) to 0.0004 where 4.1 and 5.0 both have 0.0006:
+    -17% helmets a raid over all maps."""
+    n5 = sum(t5.values())
+    tot = sum(weights.values())
+    if not n5 or not tot:
+        return weights
+    k5, kb = {}, {}
+    for t, c in t5.items():
+        k5[ctx.sub.get(t, "?")] = k5.get(ctx.sub.get(t, "?"), 0) + c
+    for t, w in weights.items():
+        kb[ctx.sub.get(t, "?")] = kb.get(ctx.sub.get(t, "?"), 0.0) + w / tot
+    scale = {k: (k5[k] / n5) / kb[k] for k in kb if k5.get(k, 0) >= least and kb[k] > 0}
+    out = {t: w / tot * scale.get(ctx.sub.get(t, "?"), 1.0) for t, w in weights.items()}
+    norm = sum(out.values()) or 1
+    return {t: w / norm for t, w in out.items()}
+
+
+def blend_static(ctx, st4, st5, blocked, everywhere=None):
     out = {}
     rep = {"types50": len(st5), "types41": len(st4), "typesBlended": 0, "itemsKept50": 0, "itemsAddedBack": 0,
            "itemsAbsentKept": 0, "typesCapped": 0}
     factors, rows = static_factors(ctx, st4, st5)
     rep["itemFactors"] = [[ctx.name(t), s, e, r] for t, s, e, r in rows]
+    if everywhere:
+        # only where this map's own sightings agree with the all-maps ratio (within Z sigma of it): a map where the
+        # item plainly didn't change keeps its own result
+        seen, exp = static_factors(ctx, st4, st5, raw=True)
+        extra = {t: f for t, f in everywhere.items() if t not in factors and exp.get(t)
+                 and abs(seen.get(t, 0) - f * exp[t]) <= Z * math.sqrt(f * exp[t]) + 1}
+        rep["itemFactorsAllMaps"] = {ctx.name(t): round(f, 3) for t, f in extra.items()}
+        factors = {**extra, **factors}
     for ctype, d5 in st5.items():
         d4 = st4.get(ctype)
         if not d4:
@@ -1436,6 +1666,7 @@ def blend_static(ctx, st4, st5, blocked):
             continue
         weights, st = share_weights(ctx, t4, t5, M_STATIC * sum(t5.values()),
                                    blocked | LIVE_REMOVED.get(ctype, set()), factors, MAP_BAND)
+        weights = kind_totals(ctx, weights, t5)
         rep["itemsKept50"] += st["changed"]
         rep["itemsAddedBack"] += st["addedBack"]
         rep["itemsAbsentKept"] += st["absentKept"]
@@ -1490,6 +1721,8 @@ def main():
     report, lines = [], []
     totals = {"spots": [[0, 0.0, 0] for _ in BUCKETS], "items": [[0, 0.0, 0] for _ in BUCKETS]}
     vobs, vexp = [0.0] * len(BANDS), [0.0] * len(BANDS)
+    everywhere = all_maps_static_factors(ctx, [(load(os.path.join(loc4, m, "staticLoot.json")),
+                                                 load(os.path.join(loc5, m, "staticLoot.json"))) for m in maps])
     for m in chosen:
         l4, l5 = loaded[m]
         # taken out on another map: blocked here too, unless 5.0 still drops it loose on this map (keycards taken out
@@ -1497,7 +1730,7 @@ def main():
         here = pres[m]["removed"].keys() | (removed_any - pres[m]["seen5"]) | (blocked_loose - removed_any)
         loose, rl = blend_loose(ctx, m, l4, l5, pres[m], here, missed_spots)
         static, rs = blend_static(ctx, load(os.path.join(loc4, m, "staticLoot.json")),
-                                  load(os.path.join(loc5, m, "staticLoot.json")), blocked_static)
+                                  load(os.path.join(loc5, m, "staticLoot.json")), blocked_static, everywhere)
         o, e = value_bias(ctx, pres[m], prices)
         vobs = [a + b for a, b in zip(vobs, o)]
         vexp = [a + b for a, b in zip(vexp, e)]
