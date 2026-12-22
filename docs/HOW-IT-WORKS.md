@@ -67,9 +67,13 @@ Whole map, as one spot's few 5.0 raids can't show a ×1.5 change but a whole map
 - **5.0 has the last word at every spot**: an item 5.0 should have seen 6 times there and never did is taken out,
   and so are the likeliest unseen ones while a list has more items 5.0 never saw than chance explains.
 
+- **Common items keep 5.0's amount**: last of all, each item 5.0 saw 100 times or more on a map gets one factor over
+  the whole map, so its expected number a raid is within 5% of 5.0's (or within what chance allows, if wider). The
+  steps above are right spot by spot but added up they moved a few common items (Adrenaline on Labs ×1.35). Loose ammo
+  is left out, as SPT's data names the rounds wrongly. Which items a spot can drop, and its chance, don't change.
+
 So the totals follow 1.x, and rare items 5.0's raids missed come back at 1.x's level. Loot value a raid ends up
-within −0% to +2% of 5.0's on every map from the blend alone (SPT 5.0.0's data); the empty container fix
-adds 0–4% to container loot where containers came out empty too often, so 0% to +4% in all (`tools/changes.md`).
+0% to +3% of 5.0's on every map (SPT 5.0.0's data), the empty container fix included (`tools/changes.md`).
 
 Containers, per container type both versions have: each item gets 4.1's share, unless 5.0 differs beyond chance
 and ×0.87–×1.15. Items only 5.0 has are kept. Items only 4.1 has come back under the same rules as loose loot.

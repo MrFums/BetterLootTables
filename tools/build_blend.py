@@ -1381,6 +1381,71 @@ def fix_ammo(ctx, m, full, mixer):
     return fixed
 
 
+# ---- common items held at 5.0's amount -------------------------------------------------------------------------------
+# Every spot's list is right by itself, yet summed over a map a common item can drift: thin spots are pulled toward the
+# map's average mix, so an item that is common at a few spots of its kind gains at all the others (Adrenaline on Labs
+# x1.35, Reserve's Iskra x0.75, 2026-12-22). 5.0 has seen these items often enough to know their amount, so it's kept.
+HOLD_SEEN = 100         # 5.0 sightings over a map from which an item's amount there is known
+HOLD_BAND = 0.05        # and it stays within this of 5.0's, or within one sigma of its sightings if that is wider
+
+
+def hold_common(ctx, full, l5, n5):
+    """Scales each common item's weight by one factor over the whole map, so its expected number a raid is 5.0's.
+    One factor an item keeps copies of a spot alike and every spot's list and chance as they are; items 5.0 hardly saw
+    are only moved by what the common ones leave. Loose ammo is left alone (5.0's names for it are wrong: fix_ammo),
+    and so are always-spawn spots. Returns {tpl: factor} for the items that needed one."""
+    def rows(spawnpoints):
+        out = []
+        for sp in spawnpoints:
+            if sp["template"].get("IsAlwaysSpawn"):
+                continue
+            by = by_tpl(entries(sp))
+            n = sum(by.values())
+            if n:
+                out.append((sp, sp["probability"], {t: c / n for t, c in by.items()}))
+        return out
+
+    def amounts(rs):
+        a = {}
+        for _, p, by in rs:
+            for t, x in by.items():
+                a[t] = a.get(t, 0.0) + p * x
+        return a
+    want = {t: a for t, a in amounts(rows(l5["spawnpoints"])).items()
+            if a * n5 >= HOLD_SEEN and ctx.items.get(t, {}).get("_parent") != AMMO}
+    rs = rows(full["spawnpoints"])
+    factor = {}
+    for _ in range(80):
+        now = {}
+        for _, p, by in rs:
+            n = sum(x * factor.get(t, 1.0) for t, x in by.items())
+            for t, x in by.items():
+                if t in want:
+                    now[t] = now.get(t, 0.0) + p * x * factor.get(t, 1.0) / n
+        worst = 0.0
+        for t, a in want.items():
+            if not now.get(t):
+                continue
+            band = max(HOLD_BAND, 1 / math.sqrt(a * n5))
+            r = now[t] / a
+            goal = min(max(r, 1 - band), 1 + band)
+            if goal != r:
+                factor[t] = factor.get(t, 1.0) * goal / r
+                worst = max(worst, abs(goal / r - 1))
+        if worst < 0.002:
+            break
+    for sp, _, by in rs:
+        if not any(t in factor for t in by):
+            continue
+        n = sum(x * factor.get(t, 1.0) for t, x in by.items())
+        tpl_of = {k: v[0] for k, v in entries(sp).items()}
+        for d in sp["itemDistribution"]:
+            t = tpl_of.get(str(d["composedKey"]["key"]))
+            if t is not None:
+                d["relativeProbability"] = round(d["relativeProbability"] * factor.get(t, 1.0) / n, 6)
+    return factor
+
+
 # ---- empty containers ----------------------------------------------------------------------------------------------
 # 1.x's containers roll no items at all far more often than 0.16.9's: supply crates 20-24% on Woods and Lighthouse
 # (about 1-5% in 4.1), weapon boxes 20-32% on five maps (0-5%), safes up to 25% (0-3%), Customs' and Interchange's
@@ -1740,6 +1805,8 @@ def main():
         dump({"staticLoot": static}, os.path.join(WORK, m, "static.json"))
         full, matched, added = full_loose(ctx, l5, loose)
         assert matched == len(loose["spots"]), f"{m}: {matched} of {len(loose['spots'])} changed spots found again"
+        held = hold_common(ctx, full, l5, pres[m]["n5"])
+        rl["commonHeld"] = sorted(([ctx.name(t), round(f, 3)] for t, f in held.items()), key=lambda x: -abs(math.log(x[1])))
         rl["ammoSpotsFixed"] = fix_ammo(ctx, m, full, mixer)
         rl["ammoSpotsLeft"] = sum(1 for sp in full["spawnpoints"] if any(str(d["composedKey"]["key"]) == "0" for d in sp["itemDistribution"]))
         compact = compact_loose(m, full, l5)
